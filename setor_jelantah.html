@@ -1,11 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Setor Jelantah</title>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-    
+    <div class="d-flex">
+        <!-- WADAH SIDEBAR: Ini yang dicari oleh JavaScript -->
+        <div id="sidebar" class="sidebar-container"></div>
+
+        <!-- AREA KONTEN UTAMA -->
+        <main class="flex-grow-1 p-4">
+            <h1>Setor Jelantah</h1>
+        </main>
+    </div>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        fetch('../components/menu.html')
+            .then(response => {
+                if (!response.ok) throw new Error('File menu tidak ditemukan');
+                return response.text();
+            })
+            .then(data => {
+                document.getElementById('sidebar').innerHTML = data;
+            })
+            .catch(error => console.error('Error:', error));
+    </script>
 </body>
 </html>
