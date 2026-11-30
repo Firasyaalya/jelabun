@@ -1,49 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu</title>
-    <link rel="stylesheet" href="/assets/css/global.css">
+    <title>Menu Jelabun</title>
+
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-    <aside class="menu">
-        <div class="logo-sidebar-menu">
-            <img src="/assets/logo/logo-white.png" alt="logo-sidebar" class="logo-sidebar">
+    <aside class="sidebar p-4">
+        <div class="text-center mb-3 pt-2">
+            <img src="../assets/logo/logo-white.png" alt="Logo" class="img-fluid" style="max-width: 320px;">
         </div>
-        <hr>
-        <ul class="nav-list">
+
+        <hr class="border-light opacity-50 my-3">
+
+        <ul class="nav nav-pills flex-column gap-4 mt-4 pt-3">
             <li class="nav-item">
-                <a href="/dashboard/dashboard.html" class="nav-link">
-                    <span class="icon-nav"><img src="/assets/icon/home-outline.svg" alt="home"></span>
+                <a href="../dashboard.html" class="nav-link d-flex align-items-center gap-3 text-white">
+                    <img src="../assets/icon/home-outline.svg" alt="home" width="24" height="24">
                     <span class="text-nav-item">Dashboard</span>
                 </a>
             </li>
             <li class="nav-item">
-                <a href="/katalog/katalog.html" class="nav-link">
-                    <span class="icon-nav"><img src="/assets/icon/shop-bag-outline.svg" alt="shop"></span>
+                <a href="../katalog.html" class="nav-link d-flex align-items-center gap-3 text-white">
+                    <img src="../assets/icon/shop-bag-outline.svg" alt="shop" width="24" height="24">
                     <span class="text-nav-item">Katalog</span>
                 </a>
             </li>
             <li class="nav-item">
-                <a href="/riwayat/riwayat.html" class="nav-link">
-                    <span class="icon-nav"><img src="/assets/icon/history-outline.svg" alt="history"></span>
+                <a href="../riwayat.html" class="nav-link d-flex align-items-center gap-3 text-white">
+                    <img src="../assets/icon/history-outline.svg" alt="history" width="24" height="24">
                     <span class="text-nav-item">Riwayat</span>
                 </a>
             </li>
             <li class="nav-item">
-                <a href="/setor_jelantah/setor_jelantah.html" class="nav-link">
-                    <span class="icon-nav"><img src="/assets/icon/raindrop-outline.svg" alt="upload"></span>
+                <a href="../setor_jelantah.html" class="nav-link d-flex align-items-center gap-3 text-white">
+                    <img src="../assets/icon/raindrop-outline.svg" alt="upload" width="24" height="24">
                     <span class="text-nav-item">Setor Jelantah</span>
                 </a>
             </li>
             <li class="nav-item">
-                <a href="/profile/profile.html" class="nav-link">
-                    <span class="icon-nav"><img src="/assets/icon/profile-outline.svg" alt="profile"></span>
+                <a href="../index.html" class="nav-link d-flex align-items-center gap-3 text-white">
+                    <img src="../assets/icon/profile-outline.svg" alt="profile" width="24" height="24">
                     <span class="text-nav-item">Profile</span>
                 </a>
             </li>
         </ul>
     </aside>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
