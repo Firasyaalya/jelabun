@@ -14,7 +14,7 @@ body {
   padding: 0;
 }
 
-// Sidebar Menu
+/* Sidebar Menu */
 .menu{
   width: 370px;
   min-width: 370px;
@@ -44,7 +44,7 @@ body {
   text-decoration: none;
 }
 
-// Logo and list navigation sidebar
+/* Logo and list navigation sidebar */
 
 .icon-nav {
   width: 20px;
@@ -83,5 +83,4 @@ body {
   text-decoration: none;
 }
 
-// Header
-
+/* Header */
