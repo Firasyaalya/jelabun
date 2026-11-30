@@ -8,14 +8,60 @@
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-    <div class="d-flex">
-        <!-- KOLOM KIRI: Khusus Sidebar -->
-        <div id="sidebar" class="sidebar-container"></div>
-        <!-- KOLOM KANAN: Header di atas, Konten di bawahnya -->
+    <div class="d-flex min-vh-100">
+        <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
+
         <main class="flex-grow-1">
-            <div id="header"></div>
-            <div class="p-4">
-                <!-- Konten Setor Jelantah di sini -->
+            <header id="header"></header>
+            <!-- <div class="card p-4">
+            </div> -->
+            <div class="card form-setor-card p-4 my-5 mx-5" style="width: 601px; height: 696px;">
+                <div class="card-header">
+                    <h5 class="card-title">Formulir Setor Minyak Jelantah</h5>
+                </div>
+                <div class="card-body">
+                    <div class="mt-2 mb-4">
+                        <label for="exampleFormControlInput1" class="form-label">Volume Minyak</label>
+                        <input type="email" class="form-control rounded-pill" id="exampleFormControlInput1" placeholder="Masukkan Volume Minyak dalam Liter">
+                    </div>
+                    <div class="mb-4">
+                        <label for="exampleFormControlInput1" class="form-label">Metode Pengumpulan</label>
+                            <select class="form-select form-control rounded-pill mb-3" aria-label="Default select example">
+                                <option selected>Pilih Metode Pengumpulan</option>
+                                <option value="1">Pick-Up</option>
+                                <option value="2">Drop-Off</option>
+                                <option value="3">Kolektif/Komunitas</option>
+                        </select>
+                    </div>
+                    <div class="mb-4">
+                        <label for="exampleFormControlInput1" class="form-label">Lokasi Pengumpulan</label>
+                            <select class="form-select form-control rounded-pill mb-3" aria-label="Default select example">
+                                <option selected>Pilih titik drop atau masukan alamat</option>
+                                <option value="1">Pick-Up</option>
+                                <option value="2">Drop-Off</option>
+                                <option value="3">Kolektif/Komunitas</option>
+                        </select>
+                    </div>
+                    <div class="mb-4">
+                    <label for="tanggalPengumpulan" class="form-label">Tanggal Pengumpulan</label>
+                        <div class="position-relative">
+                            <input 
+                            type="text" 
+                            id="tanggalPengumpulan" 
+                            class="form-control rounded-pill custom-date-input px-4 py-2" 
+                            placeholder="Pilih tanggal"
+                            onfocus="(this.type='date')"
+                            onblur="if(!this.value) this.type='text'"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="exampleFormControlTextarea1" class="form-label">Catatan</label>
+                        <textarea class="form-control" id="exampleFormControlTextarea1" 
+                        rows="3" placeholder="Tambahkan catatan jika diperlukan..."></textarea>
+                    </div>
+                </div>
             </div>
         </main>
     </div>
