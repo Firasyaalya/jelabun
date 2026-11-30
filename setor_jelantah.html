@@ -9,26 +9,30 @@
 </head>
 <body>
     <div class="d-flex">
-        <!-- WADAH SIDEBAR: Ini yang dicari oleh JavaScript -->
+        <!-- KOLOM KIRI: Khusus Sidebar -->
         <div id="sidebar" class="sidebar-container"></div>
-
-        <!-- AREA KONTEN UTAMA -->
-        <main class="flex-grow-1 p-4">
-            <h1>Setor Jelantah</h1>
+        <!-- KOLOM KANAN: Header di atas, Konten di bawahnya -->
+        <main class="flex-grow-1">
+            <div id="header"></div>
+            <div class="p-4">
+                <!-- Konten Setor Jelantah di sini -->
+            </div>
         </main>
     </div>
 
     <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
     <script>
-        fetch('../components/menu.html')
-            .then(response => {
-                if (!response.ok) throw new Error('File menu tidak ditemukan');
-                return response.text();
-            })
-            .then(data => {
-                document.getElementById('sidebar').innerHTML = data;
-            })
-            .catch(error => console.error('Error:', error));
+        function loadComponent(id, file) {
+            fetch(file)
+                .then(res => res.text())
+                .then(html => {
+                    document.getElementById(id).innerHTML = html;
+                });
+        }
+
+        // Masukkan ke wadah masing-masing
+        loadComponent('sidebar', '../components/menu.html');
+        loadComponent('header', '../components/header.html');
     </script>
 </body>
 </html>

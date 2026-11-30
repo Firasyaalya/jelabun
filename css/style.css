@@ -9,7 +9,7 @@
 
 body {
   font-family: Inter, sans-serif;
-  background-color: #f8f9fa;
+  background-color: #FAFAF6;
   margin: 0;
   padding: 0;
 }
@@ -31,76 +31,27 @@ body {
   color: #ffffff;
 }
 
-
-/* 
-// Sidebar Menu
-.menu{
-  width: 370px;
-  min-width: 370px;
-  max-width: 370px;
-  min-height: 1024px;
-  background-color: #34493b; 
-  padding: 40px 28px;
-  color: #ffffff;
+.header {
+  background-color: #ffffff;
 }
 
-.logo-sidebar {
-  width: 100%;
+.text-header {
+  margin-left: 20px;
 }
 
-.nav-list {
-  margin-top: 70px;
-  color: #ffffff;
-}
-
-.nav-item {
-  display: flex;
-  align-items: center;
-  padding-bottom: 40px;
-  /* cursor: pointer;
-  transition: background-color 0.3s ease; 
-  color: #ffffff;
-  text-decoration: none;
-}
-
-// Logo and list navigation sidebar
-
-.icon-nav {
-  width: 20px;
-  height: 20px;
-  margin-right: 12px;
-}
-
-.nav-item.text-nav-item {
-  padding-bottom: 40px;
-}
-
-.nav-list .nav-link {
-  display: flex;
-  align-items: center; 
-  gap: 12px;           
-  text-decoration: none;
-  color: #ffffff;
-}
-
-.nav-list .icon {
-  display: flex;      
-  align-items: center;
-}
-
-.nav-list .icon img {
-  width: 20px;
-  height: 20px;
-  display: block;
-}
-
-.nav-list .nav-item a,
-.nav-list .nav-item a:visited {
-  color: #ffffff;
+.h3-header {
   font-size: 24px;
-  font-weight: 400;
-  text-decoration: none;
-} */
+  font-weight: 800;
+  color: var(--color-primary);
+}
 
-// Header
+.text-minyak {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--font-color-gray);
+}
+
+.profile-avatar {
+  background-color: var(--color-fern);
+}
 
