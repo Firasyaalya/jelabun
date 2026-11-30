@@ -59,7 +59,6 @@ body {
 .text-minyak {
   font-size: 16px;
   font-weight: 400;
-  color: var(--font-color-gray);
 }
 
 .profile-avatar {
@@ -67,7 +66,31 @@ body {
   margin-right: 20px;
 }
 
-//
+.btn {
+  background-color: var(--color-primary);
+}
+
+.card-instruksi, .instruksi-text {
+  background-color: var(--color-fern);
+  color: #ffffff;
+  border
+}
+
+.table-riwayat {
+  margin-left: 50px;
+}
+
+.color-koin-riwayat {
+  color: var(--color-fern);
+}
+
+/* 
+.badge-step {
+  background-color: var(--color-secondary);
+} */
+
+
+// datepicker []
 
 .custom-date-input {
   background-color: var(--color-dust-gray); /* Sesuaikan jika ingin lebih muda, misal #ECEAE4 */

@@ -6,6 +6,46 @@
     <title>Riwayat</title>
 </head>
 <body>
-    
+    <div class="d-flex min-vh-100">
+        <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
+        <main class="flex-grow-1">
+            <header id="header"></header>
+        </main>
+        
+    </div>
+    <!-- <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function loadComponent(id, file) {
+            fetch(file)
+                .then(res => res.text())
+                .then(html => {
+                    document.getElementById(id).innerHTML = html;
+                });
+        }
+
+        // Masukkan ke wadah masing-masing
+        loadComponent('sidebar', '../components/menu.html');
+        loadComponent('header', '../components/header.html');
+    </script> -->
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function loadComponent(id, file, callback) {
+            fetch(file)
+                .then(res => res.text())
+                .then(html => {
+                    document.getElementById(id).innerHTML = html;
+                    if (callback) callback(); // Jalankan perubahan teks setelah header berhasil dimuat
+                });
+        }
+
+        // Load sidebar seperti biasa
+        loadComponent('sidebar', '../components/menu.html');
+
+        // Load header sekaligus ganti teksnya khusus untuk halaman ini
+        loadComponent('header', '../components/header.html', function() {
+            document.querySelector('#header .h3-header').textContent = 'Riwayat';
+            document.querySelector('#header .text-minyak').textContent = 'Riwayat Setor Minyak Jelantah';
+        });
+    </script>
 </body>
 </html>

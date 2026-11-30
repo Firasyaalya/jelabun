@@ -13,14 +13,14 @@
 
         <main class="flex-grow-1">
             <header id="header"></header>
-            <!-- <div class="card p-4">
-            </div> -->
-            <div class="card form-setor-card p-4 my-5 mx-5" style="width: 601px; height: 696px;">
-                <div class="card-header">
-                    <h5 class="card-title">Formulir Setor Minyak Jelantah</h5>
+            <div class="card-formulir row">
+            <div class="card form-setor-card rounded-4 p-4 my-5 mx-5" style="width: 600px; height: 700px;">
+                <!-- Formulir -->
+                <div class="card-header-setor-jelantah mt-3 mx-4">
+                    <h5>Formulir Setor Minyak Jelantah</h5>
                 </div>
                 <div class="card-body">
-                    <div class="mt-2 mb-4">
+                    <div class="mb-4">
                         <label for="exampleFormControlInput1" class="form-label">Volume Minyak</label>
                         <input type="email" class="form-control rounded-pill" id="exampleFormControlInput1" placeholder="Masukkan Volume Minyak dalam Liter">
                     </div>
@@ -61,7 +61,60 @@
                         <textarea class="form-control" id="exampleFormControlTextarea1" 
                         rows="3" placeholder="Tambahkan catatan jika diperlukan..."></textarea>
                     </div>
+                    <div class="d-grid mt-4">
+                        <button class="btn btn-primary rounded-pill py-2" type="button">Submit</button>
+                    </div>
                 </div>
+            </div>
+            <!-- Instruksi -->
+            <div class="card card-instruksi p-4 my-5 rounded-4" style="width: 332px; height: 352px;">
+                <div class="card-body p-2">
+                    <h5 class="card-title fw-bold mb-3">Instruksi Setoran</h5>
+                        <div class="d-flex align-items-start gap-3 mb-2">
+                            <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">1</span>
+                            <p class="instruksi-text mb-0">Simpan minyak jelantah dalam wadah bersih dan tertutup rapat.</p>
+                        </div>
+                        <div class="d-flex align-items-start gap-3 mb-2">
+                            <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">2</span>
+                            <p class="instruksi-text mb-0">Minimal setoran 1 liter minyak jelantah.</p>
+                        </div>
+                        <div class="d-flex align-items-start gap-3 mb-2">
+                            <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">3</span>
+                            <p class="instruksi-text mb-0">Pastikan minyak sudah dingin sebelum disetor.</p>
+                        </div>
+                        <div class="d-flex align-items-start gap-3 mb-2">
+                            <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">4</span>
+                            <p class="instruksi-text mb-0">Setiap 1 liter minyak = 10 koin Jelabun.</p>
+                        </div>
+                </div>
+            </div>
+            <!-- Riwayat -->
+             <div class="card table-riwayat rounded-4 p-4 my-1" style="width: 956px;">
+                <table class="table">
+                    <h5 class="mt-1 mb-3">Riwayat Setor Jelantah</h5>
+                    <thead>
+                        <th scope="col">Tanggal</th>
+                        <th scope="col">Volume</th>
+                        <th scope="col">Koin</th>
+                        <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                        <th scope="row">16/11/26</th>
+                        <td>5 Liter</td>
+                        <td style="color: var(--color-fern); font-weight: 500;">+25</td>
+                        <td>Diterima</td>
+                        </tr>
+                        <tr>
+                        <th scope="row">07/11/26</th>
+                        <td>5 Liter</td>
+                        <td style="color: var(--color-fern); font-weight: 500;">+25</td>
+                        <td>Diterima</td>
+                        </tr>
+                    </tbody>
+                    </table>
+             </div>
             </div>
         </main>
     </div>
