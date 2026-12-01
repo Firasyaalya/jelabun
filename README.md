@@ -6,6 +6,13 @@ JELABUN (Jelantah Jadi Sabun) adalah platform digital berbasis web yang bergerak
 Dari sisi desain interaksi, JELABUN mengadopsi konsep reward system dan edukasi pemilahan jelatah. Tujuannya adalah mengubah perilaku pengguna dari yang semula membuang minyak jelantah secara sembarangan menjadi kebiasaan menyetorkan limbah secara terukur untuk ditukarkan dengan insentif ekonomi.
 
 ## Tentang JELABUN
+Untuk mewujudkan lingkungan bebas pencemaran limbah domestik sekaligus memberdayakan ekonomi lokal, arsitektur website JELABUN dirancang ke dalam tiga modul fitur utama:
+
+**1. Setor Jelantah:** Fitur pencatatan dan penjadwalan penyetoran minyak jelantah. Pengguna dapat memantau riwayat setoran, melihat akumulasi koin dari setiap liter minyak yang disetorkan, serta menukarkannya (redeem) dengan diskon pembelian atau produk sabun hasil daur ulang.
+
+**2. Jelabun Store:** Etalase digital yang memasarkan sabun cuci piring dan sabun cuci baju berbahan dasar minyak jelantah terolah. Fitur ini sekaligus menjadi wadah distribusi bagi kelompok masyarakat lokal (seperti ibu rumah tangga/PKK dan UMKM binaan) untuk meningkatkan pendapatan mereka.
+
+**3. EduJel:** Pusat panduan praktis seputar dampak jelantah pada lingkungan serta cara menyimpan dan mengolah minyak jelantah secara mandiri.
 
 ## Rumusan Masalah
 Minyak jelantah adalah limbah minyak goreng yang telah digunakan berulang kali untuk memasak. Kurangnya kesadaran serta ketiadaan akses pengelolaan yang praktis membuat sebagian besar masyarakat rumah tangga dan pelaku usaha kuliner skala kecil membuang minyak jelantah langsung ke saluran pembuangan atau tanah. Menurut Artikel Pemerintah Kota Cirebon bidang Dinas Lingkungan Hidup (STOP, Jangan Buang Minyak Jelantah Sembarangan), minyak jelantah yang dibuang sembarangan dapat mengakibatkan Pencemaran Air, Penyumbatan Saluran Air dan Banjir, hingga Kerusakan Tanah dan Kesuburan.  
@@ -61,5 +68,15 @@ Situs web ini dirancang untuk digunakan secara berkelanjutan mengikuti siklus ak
 
 **How (Bagaimana cara kerja sistemnya?)**
 JELABUN menghadirkan alur pengalaman pengguna (user flow) yang sederhana dan intuitif dalam satu siklus tertutup. Pengguna memulai dengan mendaftarkan akun, lalu mengakses panduan penyimpanan minyak yang benar melalui fitur EduJel. Setelah minyak terkumpul, pengguna dapat mengajukan jadwal penyetoran melalui modul Stor Jelantah untuk memperoleh imbalan berupa koin, yang pada akhirnya dapat ditukarkan atau dibelanjakan menjadi produk sabun ramah lingkungan di katalog Jelabun Store.
+
+## Rancangan Sistem
+### Site Map
+[gambar]
+
+### WireFrame
+[gambar]
+
+### UI Design
+[gambar]
 
 **-Tim Pengembang: Kelompok 3 TMD CCIT 3A**
