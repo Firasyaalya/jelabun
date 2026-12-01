@@ -62,7 +62,7 @@ body {
   margin-left: 50px;
 }
 
-// datepicker
+/* datepicker */
 
 .custom-date-input {
   background-color: var(---color-dust-gray); 
@@ -97,8 +97,43 @@ body {
   text-decoration: none;
 }
 
-<<<<<<< HEAD
-// Header
-=======
-/* Header */ 
->>>>>>> b7412f2f0c6550cce3cbaf2e86ee36941dda5dca
+/* Header Homepage */ 
+.btn-login {
+  border: 1px solid var(--color-dust-gray);
+  color: var(--color-secondary);
+  background-color: #ffffff;
+}
+
+.btn-login:hover {
+  background-color: var(--color-dust-gray);
+  color: var(--color-secondary);
+}
+
+.btn-jelabun {
+  background-color: var(--color-secondary);
+  color: #ffffff;
+}
+
+.btn-jelabun:hover {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+/* Footer Homepage */
+.social-box {
+  width: 32px;
+  height: 32px;
+  background-color: var(--color-secondary);
+  color: #ffffff;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.social-box:hover {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
