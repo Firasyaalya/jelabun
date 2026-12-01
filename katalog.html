@@ -1,12 +1,112 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile
-    </title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Produk - JELABUN</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
+  <main class="katalog-container">
     
-</body>
-</html>
+    <!-- Header Katalog -->
+    <header class="katalog-header">
+      <div class="page-title">
+        <h2>Katalog Produk</h2>
+        <p>Produk sabun daur ulang dari minyak jelantah</p>
+      </div>
+
+      <div class="header-actions">
+        <div class="header-search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4b5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" placeholder="Cari" />
+        </div>
+
+        <button class="profile-btn" aria-label="Profil Pengguna">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Filter Kategori & Pencarian Produk -->
+    <section class="katalog-toolbar">
+      <div class="filter-pills">
+        <button class="pill-btn active">semua</button>
+        <button class="pill-btn">Sabun Piring</button>
+        <button class="pill-btn">Sabun Pakaian</button>
+        <button class="pill-btn">Paket</button>
+      </div>
+
+      <div class="product-search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6b7c65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" placeholder="Cari produk..." />
+      </div>
+    </section>
+
+    <!-- Daftar Kartu Produk -->
+    <section class="product-grid">
+      <!-- Produk 1 -->
+      <article class="product-card">
+        <img src="sabun-lemon.jpg" alt="Sabun Piring Aroma Lemon" class="card-image" />
+        <div class="card-body">
+          <h3 class="card-title">Sabun Piring Aroma Lemon</h3>
+          <p class="card-desc">lorem impum dolor sit amet</p>
+          <div class="card-footer">
+            <span class="card-price">Rp 22.000</span>
+            <button class="btn-buy">Beli</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produk 2 -->
+      <article class="product-card">
+        <img src="sabun-lemon.jpg" alt="Sabun Piring Aroma Lemon" class="card-image" />
+        <div class="card-body">
+          <h3 class="card-title">Sabun Piring Aroma Lemon</h3>
+          <p class="card-desc">lorem impum dolor sit amet</p>
+          <div class="card-footer">
+            <span class="card-price">Rp 22.000</span>
+            <button class="btn-buy">Beli</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produk 3 -->
+      <article class="product-card">
+        <img src="sabun-lemon.jpg" alt="Sabun Piring Aroma Lemon" class="card-image" />
+        <div class="card-body">
+          <h3 class="card-title">Sabun Piring Aroma Lemon</h3>
+          <p class="card-desc">lorem impum dolor sit amet</p>
+          <div class="card-footer">
+            <span class="card-price">Rp 22.000</span>
+            <button class="btn-buy">Beli</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produk 4 -->
+      <article class="product-card">
+        <img src="sabun-lemon.jpg" alt="Sabun Piring Aroma Lemon" class="card-image" />
+        <div class="card-body">
+          <h3 class="card-title">Sabun Piring Aroma Lemon</h3>
+          <p class="card-desc">lorem impum dolor sit amet</p>
+          <div class="card-footer">
+            <span class="card-price">Rp 22.000</span>
+            <button class="btn-buy">Beli</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Produk 5 -->
+      <article class="product-card">
+        <img src="sabun-
