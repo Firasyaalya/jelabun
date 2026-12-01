@@ -71,7 +71,7 @@ JELABUN menghadirkan alur pengalaman pengguna (user flow) yang sederhana dan int
 
 ## Rancangan Sistem
 ### Site Map
-[gambar]
+<img width="10432" height="8544" alt="DesainWeb_JelabunSiteMap" src="https://github.com/user-attachments/assets/f647adfb-07be-4f98-a12c-ec31d5bf7c28" />
 
 ### WireFrame
 [gambar]
