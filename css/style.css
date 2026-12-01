@@ -14,13 +14,13 @@ body {
   padding: 0;
 }
 
-// Sidebar Menu
-.menu{
+/* Sidebar Menu */
+.sidebar{
   width: 370px;
   min-width: 370px;
   max-width: 370px;
   min-height: 1024px;
-  background-color: #34493b; 
+  background-color: var(--color-primary); 
   padding: 40px 28px;
   color: #ffffff;
 }
@@ -34,42 +34,56 @@ body {
   color: #ffffff;
 }
 
-.nav-item {
-  display: flex;
-  align-items: center;
-  padding-bottom: 40px;
-  /* cursor: pointer;
-  transition: background-color 0.3s ease; */
-  color: #ffffff;
-  text-decoration: none;
+.header {
+  background-color: #ffffff;
 }
 
-// Logo and list navigation sidebar
-
-.icon-nav {
-  width: 20px;
-  height: 20px;
-  margin-right: 12px;
+.text-header {
+  margin-left: 20px;
 }
 
-.nav-item.text-nav-item {
-  padding-bottom: 40px;
+.h3-header {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--color-primary);
 }
 
-.nav-list .nav-link {
-  display: flex;
-  align-items: center; 
-  gap: 12px;           
-  text-decoration: none;
-  color: #ffffff;
+.text-minyak {
+  font-size: 16px;
+  font-weight: 400;
 }
 
-.nav-list .icon {
-  display: flex;      
-  align-items: center;
+.profile-avatar {
+  background-color: var(--color-fern);
+  margin-right: 20px;
 }
 
-.nav-list .icon img {
+.table-riwayat {
+  margin-left: 50px;
+}
+
+// datepicker
+
+.custom-date-input {
+  background-color: var(---color-dust-gray); 
+  border: 1px solid var(--font-color-gray);
+  color: var(--color-secondary);
+  font-family: 'Inter', sans-serif;
+}
+
+.custom-date-input::placeholder {
+  color: var(--font-color-gray);
+}
+
+.custom-date-input:focus {
+  background-color: #ffffff;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 0.2rem rgba(58, 90, 64, 0.15);
+}
+
+/* Mengatur posisi & tampilan ikon kalender bawaan browser saat type berubah menjadi date */
+.custom-date-input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
   width: 20px;
   height: 20px;
   display: block;
@@ -83,4 +97,8 @@ body {
   text-decoration: none;
 }
 
+<<<<<<< HEAD
 // Header
+=======
+/* Header */ 
+>>>>>>> b7412f2f0c6550cce3cbaf2e86ee36941dda5dca

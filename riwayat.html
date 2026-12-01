@@ -3,9 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Riwayat</title>
+    <title>Riwayat Setor Jelantah</title>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-    
+    <div class="d-flex min-vh-100">
+        <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
+        <main class="flex-grow-1">
+            <header id="header"></header>
+            <!-- Riwayat -->
+             <div class="card table-riwayat rounded-4 p-4 mt-5" style="width: 956px;">
+                <table class="table">
+                    <h5 class="mt-1 mb-3">Riwayat Setor Jelantah</h5>
+                    <thead>
+                        <th scope="col">Tanggal</th>
+                        <th scope="col">Volume</th>
+                        <th scope="col">Koin</th>
+                        <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                        <th scope="row">16/11/26</th>
+                        <td>5 Liter</td>
+                        <td style="color: var(--color-fern); font-weight: 500;">+25</td>
+                        <td>Diterima</td>
+                        </tr>
+                        <tr>
+                        <th scope="row">07/11/26</th>
+                        <td>5 Liter</td>
+                        <td style="color: var(--color-fern); font-weight: 500;">+25</td>
+                        <td>Diterima</td>
+                        </tr>
+                    </tbody>
+                    </table>
+             </div>
+            </div>
+        </main>
+        
+    </div>
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function loadComponent(id, file, callback) {
+            fetch(file)
+                .then(res => res.text())
+                .then(html => {
+                    document.getElementById(id).innerHTML = html;
+                    if (callback) callback(); 
+                });
+        }
+        loadComponent('sidebar', '../components/menu.html');
+
+        loadComponent('header', '../components/header.html', function() {
+            document.querySelector('#header .h3-header').textContent = 'Riwayat';
+            document.querySelector('#header .text-minyak').textContent = 'Riwayat Setor Minyak Jelantah';
+        });
+    </script>
 </body>
 </html>
