@@ -61,13 +61,13 @@ Pengembangan JELABUN dilatarbelakangi oleh tingginya tingkat pencemaran air dan 
 Platform ini menyasar tiga segmen pengguna utama dalam ekosistem ekonomi sirkular. Pertama adalah ibu rumah tangga dan warga domestik yang berperan sebagai penyetor limbah skala harian. Kedua adalah pelaku UMKM kuliner sebagai penyetor limbah rutin dengan volume besar. Ketiga adalah konsumen sadar lingkungan (eco-conscious consumers) serta mitra kelompok PKK dan UMKM lokal yang menjadi penggerak produksi sekaligus pembeli di ekosistem Jelabun Store.
 
 **Where (Di mana platform ini diimplementasikan?)**
-JELABUN diimplementasikan dalam bentuk situs web dengan pendekatan responsive web design agar dapat diakses secara fleksibel melalui perangkat mobile maupun desktop. Secara geografis dan sosial, platform ini difokuskan untuk menjangkau masyarakat di kawasan pemukiman urban dan sub-urban yang memiliki tingkat aktivitas memasak rumah tangga maupun usaha kuliner yang tinggi.
+Secara geografis dan sosial, platform ini difokuskan untuk menjangkau masyarakat di kawasan pemukiman urban dan sub-urban yang memiliki tingkat aktivitas memasak rumah tangga maupun usaha kuliner yang tinggi.
 
 **When (Kapan platform ini digunakan?)**
 Situs web ini dirancang untuk digunakan secara berkelanjutan mengikuti siklus aktivitas harian dan mingguan pengguna. Keterlibatan pengguna dimulai sejak tahap pengumpulan dan penyimpanan minyak bekas di rumah, berlanjut pada proses penjadwalan penyetoran berkala, hingga tahap akumulasi dan penukaran poin dalam jangka panjang.
 
 **How (Bagaimana cara kerja sistemnya?)**
-JELABUN menghadirkan alur pengalaman pengguna (user flow) yang sederhana dan intuitif dalam satu siklus tertutup. Pengguna memulai dengan mendaftarkan akun, lalu mengakses panduan penyimpanan minyak yang benar melalui fitur EduJel. Setelah minyak terkumpul, pengguna dapat mengajukan jadwal penyetoran melalui modul Stor Jelantah untuk memperoleh imbalan berupa koin, yang pada akhirnya dapat ditukarkan atau dibelanjakan menjadi produk sabun ramah lingkungan di katalog Jelabun Store.
+Pengguna memulai dengan mendaftarkan akun, lalu mengakses panduan penyimpanan minyak yang benar melalui fitur EduJel. Setelah minyak terkumpul, pengguna dapat mengajukan jadwal penyetoran melalui modul Stor Jelantah untuk memperoleh imbalan berupa koin, yang pada akhirnya dapat ditukarkan atau dibelanjakan menjadi produk sabun ramah lingkungan di katalog Jelabun Store.
 
 ## Rancangan Sistem
 ### Site Map
