@@ -74,12 +74,30 @@ JELABUN menghadirkan alur pengalaman pengguna (user flow) yang sederhana dan int
 <img width="10432" height="8544" alt="DesainWeb_JelabunSiteMap" src="https://github.com/user-attachments/assets/f647adfb-07be-4f98-a12c-ec31d5bf7c28" />
 
 ### WireFrame
-<img width="360" height="516" alt="DesainWeb_Jelabun_Wireframe_Homepage" src="https://github.com/user-attachments/assets/8a08e009-ca86-4458-9222-0e68360c5f01" /> 
+<table>
+  <tr>
+    <td align="center" valign="middle">
+<img width="360" height="516" alt="DesainWeb_Jelabun_Wireframe_Homepage" src="https://github.com/user-attachments/assets/8a08e009-ca86-4458-9222-0e68360c5f01" />
+    </td>
+    <td align="center" valign="middle">
 <img width="360" height="256" alt="DesainWeb_Jelabun_Wireframe_Dashboard" src="https://github.com/user-attachments/assets/61eb2c20-e370-4ffc-a055-eeecef579075" /> 
+    </td>
+    <td align="center" valign="middle">
 <img width="360" height="366" alt="DesainWeb_Jelabun_Wireframe_setorJelantah" src="https://github.com/user-attachments/assets/8ef81a58-06d8-49c0-ad20-24536f909520" /> 
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
 <img width="360" height="256"" alt="DesainWeb_Jelabun_Wireframe_Katalog" src="https://github.com/user-attachments/assets/a0d24e6e-2351-4b4f-838b-70c269c88b6b" /> 
+    </td>
+    <td align="center" valign="middle">
 <img width="360" height="256" alt="DesainWeb_Jelabun_Wireframe_Riwayat" src="https://github.com/user-attachments/assets/c9795509-678d-4858-a0a2-22dbb1691462" />
+    </td>
+    <td align="center" valign="middle">
 <img width="360" height="256" alt="DesainWeb_Jelabun_Wireframe_profil" src="https://github.com/user-attachments/assets/a9f9745e-427c-44ab-bb0a-58ba425ff3b9" />
+    </td>
+  </tr>
+</table>
 
 ### UI Design
 [gambar]
