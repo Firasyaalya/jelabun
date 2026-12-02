@@ -1,37 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Homepage</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
+
 <body class="bg-white">
     <div id="navbar"></div>
-    <script>
-        fetch('components/navbar.html')
-        .then(response => response.text())
-        .then(data => {document.getElementById('navbar').innerHTML = data;
-        });
-    </script>
 
     <main>
         <section class="container my-3">
-            <div class="hero-banner rounded-4 d-flex flex-column justify-content-center align-items-center text-white text-center px-4 p-5">
-                <h1 class="display-5 fw-bold mb-3">Ubah Munyak Jelantah<br>Menjadi Manfaat</h1>
+            <div
+                class="hero-banner rounded-4 d-flex flex-column justify-content-center align-items-center text-white text-center px-4 p-5">
+                <h1 class="display-5 fw-bold mb-3">Ubah Minyak Jelantah<br>Menjadi Manfaat</h1>
                 <p class="hero-subtitle mb-4">
                     Satu langkah kecil untuk bumi yang lebih bersih.<br>
-                    Jangan buang minyak jelantah sembarangan. Kumpulkan minyak jelantahmu bersama JELABUN dan ubah limbah menjadi produk baru yang penuh makna.
+                    Jangan buang minyak jelantah sembarangan. Kumpulkan minyak jelantahmu bersama JELABUN dan ubah
+                    limbah menjadi produk baru yang penuh makna.
                 </p>
-                <a href="dashboard.html" class="btn btn-outline-light btn-jelabun rounded-pill px-4 py-2">Mulai Sekarang</a>
+                <a href="dashboard.html" class="btn btn-outline-light btn-jelabun rounded-pill px-4 py-2">Mulai
+                    Sekarang</a>
             </div>
         </section>
-        
+
+        <!-- Cara Kerja JELABUN -->
+        <section class="container my-5">
+            <div class="border rounded-4 py-5 px-4 text-center bg-white">
+                <h2 class="fw-bold mb-2">Cara Kerja Jelabun</h2>
+                <p class="text-muted mb-5"> Tiga langkah mudah untuk berkontribusi pada lingkungan yang lebih bersih.
+                </p>
+
+                <div class="row g-4 justify-content-center">
+
+                    <!-- Langkah 01 -->
+                    <div class="col-md-4 px-4">
+                        <div class="step-icon-box mx-auto mb-3">
+                            <img src="assets/icon/droplet.svg" alt="Kumpulkan Minyak" width="28" height="28">
+                        </div>
+
+                        <p class="fw-bold small text-muted mb-1">01</p>
+                        <h6 class="fw-bold mb-2">Kumpulkan Minyak</h6>
+                        <p class="text-muted small mb-0">Kumpulkan minyak jelantah bekas memasak di rumah atau bisnis
+                            Anda ke dalam wadah tertutup.</p>
+                    </div>
+
+                    <!-- Langkah 02 -->
+                    <div class="col-md-4 px-4">
+                        <div class="step-icon-box mx-auto mb-3">
+                            <img src="assets/icon/package.svg" alt="Setor ke Jelabun" width="28" height="28">
+                        </div>
+
+                        <p class="fw-bold small text-muted mb-1">02</p>
+                        <h6 class="fw-bold mb-2">Setor ke Jelabun</h6>
+                        <p class="text-muted small mb-0">Setor minyak jelantah ke titik pengumpulan terdekat atau
+                            jadwalkan penjemputan.</p>
+                    </div>
+
+                    <!-- Langkah 03 -->
+                    <div class="col-md-4 px-4">
+                        <div class="step-icon-box mx-auto mb-3">
+                            <img src="assets/icon/recycle.svg" alt="Daur Ulang" width="28" height="28">
+                        </div>
+                        <p class="fw-bold small text-muted mb-1">03</p>
+                        <h6 class="fw-bold mb-2">Daur Ulang</h6>
+                        <p class="text-muted small mb-0">Minyak jelantah diolah menjadi sabun cuci dan sabun piring
+                            ramah lingkungan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Masih extensions -->
         <section class="container my-3">
-            <h2 class="text-center mb-4">Fitur Utama</h2>
+            <h2 class="text-center mb-4">Dampak Nyata Jelabun</h2>
             <div class="row text-center">
                 <div class="col-md-4 mb-4">
                     <img src="assets/images/feature1.png" alt="Fitur 1" class="img-fluid mb-3">
@@ -41,7 +86,8 @@
                 <div class="col-md-4 mb-4">
                     <img src="assets/images/feature2.png" alt="Fitur 2" class="img-fluid mb-3">
                     <h5>Katalog Produk</h5>
-                    <p class="text-muted">Menampilkan katalog produk sabun ramah lingkungan yang dihasilkan dari minyak jelantah.</p>
+                    <p class="text-muted">Menampilkan katalog produk sabun ramah lingkungan yang dihasilkan dari minyak
+                        jelantah.</p>
                 </div>
                 <div class="col-md-4 mb-4">
                     <img src="assets/images/feature3.png" alt="Fitur 3" class="img-fluid mb-3">
@@ -49,18 +95,12 @@
                     <p class="text-muted">Memudahkan pengguna untuk melihat riwayat transaksi mereka.</p>
                 </div>
             </div>
-
         </section>
     </main>
-    <div id="footer"></div>
-    <script>
-        fetch('components/navbar.html')
-        .then(res => res.text())
-        .then(data => document.getElementById('navbar').innerHTML = data);
 
-        fetch('components/footer.html')
-         .then(res => res.text())
-         .then(data => document.getElementById('footer').innerHTML = data);
-  </script>
+    <div id="footer"></div>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/homepage.js"></script>
 </body>
+
 </html>
