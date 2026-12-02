@@ -16,8 +16,42 @@
         .then(data => {document.getElementById('navbar').innerHTML = data;
         });
     </script>
-    
 
+    <main>
+        <section class="container my-3">
+            <div class="hero-banner rounded-4 d-flex flex-column justify-content-center align-items-center text-white text-center px-4 p-5">
+                <h1 class="display-5 fw-bold mb-3">Ubah Munyak Jelantah<br>Menjadi Manfaat</h1>
+                <p class="hero-subtitle mb-4">
+                    Satu langkah kecil untuk bumi yang lebih bersih.<br>
+                    Jangan buang minyak jelantah sembarangan. Kumpulkan minyak jelantahmu bersama JELABUN dan ubah limbah menjadi produk baru yang penuh makna.
+                </p>
+                <a href="dashboard.html" class="btn btn-outline-light btn-jelabun rounded-pill px-4 py-2">Mulai Sekarang</a>
+            </div>
+        </section>
+        
+        <!-- Masih extensions -->
+        <section class="container my-3">
+            <h2 class="text-center mb-4">Fitur Utama</h2>
+            <div class="row text-center">
+                <div class="col-md-4 mb-4">
+                    <img src="assets/images/feature1.png" alt="Fitur 1" class="img-fluid mb-3">
+                    <h5>Setor Jelantah</h5>
+                    <p class="text-muted">Menyediakan layanan setor minyak jelantah dengan mudah dan cepat.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <img src="assets/images/feature2.png" alt="Fitur 2" class="img-fluid mb-3">
+                    <h5>Katalog Produk</h5>
+                    <p class="text-muted">Menampilkan katalog produk sabun ramah lingkungan yang dihasilkan dari minyak jelantah.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <img src="assets/images/feature3.png" alt="Fitur 3" class="img-fluid mb-3">
+                    <h5>Riwayat Transaksi</h5>
+                    <p class="text-muted">Memudahkan pengguna untuk melihat riwayat transaksi mereka.</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
     <div id="footer"></div>
     <script>
         fetch('components/navbar.html')

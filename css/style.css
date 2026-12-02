@@ -97,7 +97,8 @@ body {
   text-decoration: none;
 }
 
-/* Header Homepage */ 
+/* == HOMEPAGE == */
+/* Header */ 
 .btn-login {
   border: 1px solid var(--color-dust-gray);
   color: var(--color-secondary);
@@ -119,7 +120,7 @@ body {
   color: #ffffff;
 }
 
-/* Footer Homepage */
+/* Footer */
 .social-box {
   width: 32px;
   height: 32px;
@@ -136,4 +137,22 @@ body {
 .social-box:hover {
   background-color: var(--color-primary);
   color: #ffffff;
+}
+
+/* Hero section */
+.hero-banner {
+  min-height: 360px;
+  background-image:
+    linear-gradient(
+      color-mix(in srgb, var(--color-secondary) 60%, transparent),
+      color-mix(in srgb, var(--color-secondary) 60%, transparent)),
+    url('../assets/images/sabun0.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-subtitle {
+  max-width: 600px;
+  font-size: 0.95rem;
+  line-height: 1.6;
 }
