@@ -134,7 +134,6 @@ body {
 
 .social-box:hover {
   background-color: var(--color-fern);
-  color: #ffffff;
 }
 
 /* Hero section */
@@ -155,6 +154,7 @@ body {
   line-height: 1.6;
 }
 
+/* isi homepage */
 .step-icon-box {
   width: 56px;
   height: 56px;
@@ -163,4 +163,12 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.impact-card {
+  background-color: var(--color-primary);
+}
+
+.text-dampak {
+  color: #fff7cd;
 }
