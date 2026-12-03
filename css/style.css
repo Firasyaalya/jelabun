@@ -98,10 +98,10 @@ body {
   text-decoration: none;
 }
 
-// Profile Circle
-.profile-circle-acc {
+// Harusnya untuk styling profile circle di halaman akun, namun tidak terpanggil
+/* .profile-circle-acc {
     width: 120px;
     height: 120px;
     background-color: #eff3ea;
     border: 1px solid #b5beb0;
-}
+} */
