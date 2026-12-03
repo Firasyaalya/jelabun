@@ -3,9 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akun</title>
+    <title>Profile</title>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-    
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function loadComponent(id, file, callback) {
+            fetch(file)
+                .then(res => res.text())
+                .then(html => {
+                    document.getElementById(id).innerHTML = html;
+                    if (callback) callback(); 
+                });
+        }
+        loadComponent('sidebar', '../components/menu.html');
+
+        loadComponent('header', '../components/header.html', function() {
+            document.querySelector('#header .h3-header').textContent = 'Profile';
+            document.querySelector('#header .text-minyak').textContent = 'Informasi Pribadi';
+        });
+    </script>
 </body>
 </html>
