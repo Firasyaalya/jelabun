@@ -172,3 +172,8 @@ body {
 .text-dampak {
   color: #fff7cd;
 }
+
+/* == LOGIN PAGE == */
+.login-page {
+  background: radial-gradient(circle at top left, var(--color-fern) 0%, var(--color-primary) 45%, var(--color-secondary) 100%);
+}
