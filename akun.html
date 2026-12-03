@@ -3,9 +3,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akun</title>
+    <title>Profile</title>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-    
+    <div class="d-flex min-vh-100">
+        <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
+        <main class="flex-grow-1">
+            <header id="header"></header>
+             <div class="main-content min-vh-100 d-flex flex-column">
+                <div class="container-fluid px-4 px-md-5 py-4 flex-grow-1">
+
+                <div class="card custom-card py-5 px-3 mb-4 text-center">
+                    <div class="avatar-circle mb-3">
+                    <i class="bi bi-person-fill"></i>
+                    </div>
+                    <div>
+                    <a href="#" class="edit-photo-link">
+                        <i class="bi bi-pencil-square"></i> Ubah
+                    </a>
+                    </div>
+                </div>
+
+                <div class="menu-group mb-4">
+                    <a href="#" class="menu-item">
+                    <span>Nama</span>
+                    <i class="bi bi-chevron-right"></i>
+                    </a>
+                    <a href="#" class="menu-item">
+                    <span>Bio</span>
+                    <i class="bi bi-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="menu-group mb-4">
+                    <a href="#" class="menu-item">
+                    <span>Jenis Kelamin</span>
+                    <i class="bi bi-chevron-right"></i>
+                    </a>
+                    <a href="#" class="menu-item">
+                    <span>Tanggal Lahir</span>
+                    <i class="bi bi-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="menu-group mb-4">
+                    <a href="#" class="menu-item">
+                    <span>No. Handphone</span>
+                    <i class="bi bi-chevron-right"></i>
+                    </a>
+                    <a href="#" class="menu-item">
+                    <span>Email</span>
+                    <i class="bi bi-chevron-right"></i>
+                    </a>
+                </div>
+                </div>
+            </div>
+        </main>
+        
+    </div>
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function loadComponent(id, file, callback) {
+            fetch(file)
+                .then(res => res.text())
+                .then(html => {
+                    document.getElementById(id).innerHTML = html;
+                    if (callback) callback(); 
+                });
+        }
+        loadComponent('sidebar', '../components/menu.html');
+
+        loadComponent('header', '../components/header.html', function() {
+            document.querySelector('#header .h3-header').textContent = 'Riwayat';
+            document.querySelector('#header .text-minyak').textContent = 'Riwayat Setor Minyak Jelantah';
+        });
+    </script>
 </body>
 </html>
