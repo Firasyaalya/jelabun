@@ -20,7 +20,7 @@ body {
   min-width: 370px;
   max-width: 370px;
   min-height: 1024px;
-  background-color: var(--color-primary); 
+  background-color: var(--color-secondary); 
   padding: 40px 28px;
   color: #ffffff;
 }
