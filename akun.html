@@ -10,58 +10,55 @@
 <body>
     <div class="d-flex min-vh-100">
         <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
-        <main class="flex-grow-1">
+        
+        <main class="flex-grow-1 d-flex flex-column profile-page-bg">
             <header id="header"></header>
-             <div class="main-content min-vh-100 d-flex flex-column">
-                <div class="container-fluid px-4 px-md-5 py-4 flex-grow-1">
-
-                <div class="card custom-card py-5 px-3 mb-4 text-center">
-                    <div class="avatar-circle mb-3">
-                    <i class="bi bi-person-fill"></i>
+            <div class="container-fluid px-4 px-md-5 py-4 flex-grow-1">
+                <div class="card border-0 rounded-4 shadow-sm py-5 px-3 mb-4 text-center">
+                    <div class="rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3" style="width: 120px; height: 120px; background-color: #eff3ea; border: 1px solid #b5beb0;">
+                        <img src="../assets/icon/profile-outline-ver2.svg" alt="" width="56">
                     </div>
                     <div>
-                    <a href="#" class="edit-photo-link">
-                        <i class="bi bi-pencil-square"></i> Ubah
-                    </a>
+                        <a href="#" class="text-dark text-decoration-none">
+                            <img src="#" alt="" width="16" class="me-1"> Ubah
+                        </a>
                     </div>
                 </div>
 
-                <div class="menu-group mb-4">
-                    <a href="#" class="menu-item">
-                    <span>Nama</span>
-                    <i class="bi bi-chevron-right"></i>
-                    </a>
-                    <a href="#" class="menu-item">
-                    <span>Bio</span>
-                    <i class="bi bi-chevron-right"></i>
-                    </a>
+                <div class="list-group rounded-4 shadow-sm mb-4">
+                    <div class="list-group-item list-group-item-action border-0 border-bottom py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>Nama</span>
+                        <img src="../assets/icon/arrow.svg" alt="" width="14">
+                    </div>
+                    <div class="list-group-item list-group-item-action border-0 py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>Bio</span>
+                        <img src="../assets/icon/arrow.svg" alt="" width="14">
+                    </div>
                 </div>
 
-                <div class="menu-group mb-4">
-                    <a href="#" class="menu-item">
-                    <span>Jenis Kelamin</span>
-                    <i class="bi bi-chevron-right"></i>
-                    </a>
-                    <a href="#" class="menu-item">
-                    <span>Tanggal Lahir</span>
-                    <i class="bi bi-chevron-right"></i>
-                    </a>
+                <div class="list-group rounded-4 shadow-sm mb-4">
+                    <div class="list-group-item list-group-item-action border-0 border-bottom py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>Jenis Kelamin</span>
+                        <img src="../assets/icon/arrow.svg" alt="" width="14">
+                    </div>
+                    <div class="list-group-item list-group-item-action border-0 py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>Tanggal Lahir</span>
+                        <img src="../assets/icon/arrow.svg" alt="" width="14">
+                    </div>
                 </div>
 
-                <div class="menu-group mb-4">
-                    <a href="#" class="menu-item">
-                    <span>No. Handphone</span>
-                    <i class="bi bi-chevron-right"></i>
-                    </a>
-                    <a href="#" class="menu-item">
-                    <span>Email</span>
-                    <i class="bi bi-chevron-right"></i>
-                    </a>
-                </div>
+                <div class="list-group rounded-4 shadow-sm mb-4">
+                    <div class="list-group-item list-group-item-action border-0 border-bottom py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>No. Handphone</span>
+                        <img src="../assets/icon/arrow.svg" alt="" width="14">
+                    </div>
+                    <div class="list-group-item list-group-item-action border-0 py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>Email</span>
+                        <img src="../assets/icon/arrow.svg" alt="" width="14">
+                    </div>
                 </div>
             </div>
         </main>
-        
     </div>
     <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
     <script>
@@ -76,8 +73,8 @@
         loadComponent('sidebar', '../components/menu.html');
 
         loadComponent('header', '../components/header.html', function() {
-            document.querySelector('#header .h3-header').textContent = 'Riwayat';
-            document.querySelector('#header .text-minyak').textContent = 'Riwayat Setor Minyak Jelantah';
+            document.querySelector('#header .h3-header').textContent = 'Profile';
+            document.querySelector('#header .text-minyak').textContent = 'Informasi Pribadi';
         });
     </script>
 </body>
