@@ -97,3 +97,11 @@ body {
   font-weight: 400;
   text-decoration: none;
 }
+
+// Profile Circle
+.profile-circle {
+    width: 120px;
+    height: 120px;
+    background-color: #eff3ea;
+    border: 1px solid #b5beb0;
+}

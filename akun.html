@@ -8,6 +8,58 @@
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+    <div class="d-flex min-vh-100">
+        <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
+        
+        <main class="flex-grow-1 d-flex flex-column profile-page-bg">
+            <header id="header"></header>
+            <div class="container-fluid px-4 px-md-5 py-4 flex-grow-1">
+                <div class="card border-0 rounded-4 shadow-sm py-5 px-3 mb-4 text-center">
+                    <div class="profile-circle rounded-circle d-flex align-items-center justify-content-center mx-auto mb-3">
+                        <img src="../assets/icon/profile-outline-ver2.svg" alt="" width="56">
+                    </div>
+                    <div>
+                        <a href="#" class="text-dark text-decoration-none">
+                            <img src="#" alt="" width="16" class="me-1"> Ubah
+                        </a>
+                    </div>
+                </div>
+
+                <div class="list-group rounded-4 shadow-sm mb-4">
+                    <a href="#" class="list-group-item list-group-item-action border-0 border-bottom py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>Nama</span>
+                        <img src="#" alt="" width="14">
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action border-0 py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>Bio</span>
+                        <img src="#" alt="" width="14">
+                    </a>
+                </div>
+
+                <div class="list-group rounded-4 shadow-sm mb-4">
+                    <a href="#" class="list-group-item list-group-item-action border-0 border-bottom py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>Jenis Kelamin</span>
+                        <img src="#" alt="" width="14">
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action border-0 py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>Tanggal Lahir</span>
+                        <img src="#" alt="" width="14">
+                    </a>
+                </div>
+
+                <div class="list-group rounded-4 shadow-sm mb-4">
+                    <a href="#" class="list-group-item list-group-item-action border-0 border-bottom py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>No. Handphone</span>
+                        <img src="#" alt="" width="14">
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action border-0 py-3 px-4 d-flex justify-content-between align-items-center">
+                        <span>Email</span>
+                        <img src="#" alt="" width="14">
+                    </a>
+                </div>
+            </div>
+        </main>
+    </div>
     <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
     <script>
         function loadComponent(id, file, callback) {
