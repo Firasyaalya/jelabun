@@ -177,3 +177,57 @@ body {
 .login-page {
   background: radial-gradient(circle at top left, var(--color-fern) 0%, var(--color-primary) 45%, var(--color-secondary) 100%);
 }
+
+.login-box {
+  max-width: 360px;
+}
+
+.login-input,
+.login-input:focus {
+  background-color: transparent;
+  color: #ffffff;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 0;
+  padding-inline: 0;
+  box-shadow: none;
+}
+
+.login-input:focus {
+  border-bottom-color: #ffffff;
+}
+
+.login-input::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.login-check,
+.login-check-label {
+  cursor: pointer;
+}
+
+.login-link:hover {
+  text-decoration: underline !important;
+}
+
+.login-check-label:hover,
+.login-link:hover
+{
+  color: #ffffff !important;
+}
+
+.login-check:checked {
+  background-color: var(--color-dry-sage);
+  border-color: #ffffff;
+}
+
+.btn-login-submit {
+  background-color: #ffffff;
+  color: var(--color-secondary);
+  letter-spacing: 1px;
+}
+
+.btn-login-submit:hover {
+  background-color: var(--color-dust-gray);
+  color: var(--color-secondary);
+}
