@@ -3,10 +3,205 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile
-    </title>
+    <title>Katalog Produk - Jelabun</title>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+
+    </style>
 </head>
 <body>
-    
+    <div class="d-flex min-vh-100">
+        <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
+        <main class="flex-grow-1 d-flex flex-column">
+            <header id="header"></header>
+
+            <!-- Isi Katalog Produk -->
+            <div class="container-fluid px-4 py-4">
+                
+                <!-- Baris Filter & Pencarian -->
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    <div class="d-flex flex-wrap gap-2" id="filter-buttons">
+                        <button class="btn btn-filter active" data-filter="semua">semua</button>
+                        <button class="btn btn-filter" data-filter="sabun-piring">Sabun Piring</button>
+                        <button class="btn btn-filter" data-filter="sabun-pakaian">Sabun Pakaian</button>
+                        <button class="btn btn-filter" data-filter="paket">Paket</button>
+                    </div>
+
+                    <div class="search-box d-flex align-items-center gap-2">
+                        <i class="bi bi-search text-muted"></i>
+                        <input type="text" id="searchInput" placeholder="Cari produk...">
+                    </div>
+                </div>
+
+                <!-- Grid Kartu Produk -->
+                <div class="row g-4 mb-5" id="productGrid">
+                    <div class="col-12 col-md-6 col-lg-4 product-item" data-category="sabun-piring">
+                        <div class="card product-card h-100">
+                            <img src="assets/images/sabun1.jpg" class="product-img" alt="Sabun Piring Batang Aroma Jeruk Nipis – Eco-Dish Bar Lime">
+                            <div class="card-body p-3">
+                                <h6 class="product-title">Sabun Piring Batang Aroma Jeruk Nipis – Eco-Dish Bar Lime</h6>
+                                <p class="product-desc">Ekstrak jeruk nipisnya efektif mengangkat lemak membandel, menghilangkan bau amis, dan tetap lembut di tangan.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="product-price">Rp 22.000</span>
+                                    <button class="btn btn-beli">Beli</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 product-item" data-category="sabun-piring">
+                        <div class="card product-card h-100">
+                            <img src="assets/images/sabun2.jpg" class="product-img" alt="Sabun Piring Batang Aroma Lemon – Eco-Dish Bar Zesty Lemon">
+                            <div class="card-body p-3">
+                                <h6 class="product-title">Sabun Piring Batang Aroma Lemon – Eco-Dish Bar Zesty Lemon</h6>
+                                <p class="product-desc">Sabun cuci piring padat dengan aroma lemon segar yang membuat peralatan makan bersih kesat tanpa residu licin.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="product-price">Rp 22.000</span>
+                                    <button class="btn btn-beli">Beli</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 product-item" data-category="sabun-piring">
+                        <div class="card product-card h-100">
+                            <img src="assets/images/sabun3.jpg" class="product-img" alt="Sabun Piring Batang Aroma Apel – Eco-Dish Bar Green Apple">
+                            <div class="card-body p-3">
+                                <h6 class="product-title">Sabun Piring Batang Aroma Apel – Eco-Dish Bar Green Apple</h6>
+                                <p class="product-desc">Sabun cuci piring padat beraroma apel hijau yang menyegarkan dengan busa melimpah. Diformulasikan khusus agar ampuh membersihkan sisa minyak sekaligus ramah bagi lingkungan dan kulit sensitif.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="product-price">Rp 24.000</span>
+                                    <button class="btn btn-beli">Beli</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 product-item" data-category="sabun-pakaian">
+                        <div class="card product-card h-100">
+                            <img src="assets/images/sabun4.jpg" class="product-img" alt="Sabun Baju Cair Aroma Akasia – Eco-Laundry Liquid Fresh Acacia">
+                            <div class="card-body p-3">
+                                <h6 class="product-title">Sabun Baju Cair Aroma Akasia – Eco-Laundry Liquid Fresh Acacia</h6>
+                                <p class="product-desc">Deterjen cair ramah lingkungan dengan keharuman bunga akasia segar ala laundry profesional. Efektif mengangkat noda keringat serta mencegah bau apek pada pakaian saat dijemur.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="product-price">Rp 32.000</span>
+                                    <button class="btn btn-beli">Beli</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 product-item" data-category="sabun-pakaian">
+                        <div class="card product-card h-100">
+                            <img src="assets/images/sabun5.jpg" class="product-img" alt="Sabun Baju Cair Aroma White Musk – Eco-Laundry Liquid Soft Musk">
+                            <div class="card-body p-3">
+                                <h6 class="product-title">Sabun Baju Cair Aroma White Musk – Eco-Laundry Liquid Soft Musk</h6>
+                                <p class="product-desc">Sabun cuci baju cair beraroma white musk yang lembut, bersih, dan menenangkan. Menjaga serat kain tetap halus, aman untuk kulit sensitif, serta memberikan wangi segar tahan lama.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="product-price">Rp 35.000</span>
+                                    <button class="btn btn-beli">Beli</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4 product-item" data-category="paket">
+                        <div class="card product-card h-100">
+                            <img src="assets/images/sabun6.jpg" class="product-img" alt="Paket Sabun Piring Bar (Isi 3 Varian) – Trio Eco-Dish Bar Bundle">
+                            <div class="card-body p-3">
+                                <h6 class="product-title">Paket Sabun Piring Bar (Isi 3 Varian) – Trio Eco-Dish Bar Bundle</h6>
+                                <p class="product-desc">Paket hemat berisi 3 sabun piring batang lengkap semua varian (Jeruk Nipis, Lemon, dan Apel). Pilihan tepat untuk stok dapur bulanan yang lebih irit, praktis, dan mendukung gaya hidup zero-waste.</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="product-price">Rp 59.000</span>
+                                    <button class="btn btn-beli">Beli</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Banner Tukar Koin di Bagian Bawah -->
+                <div class="promo-banner d-flex flex-wrap justify-content-between align-items-center gap-3">
+                    <span class="fw-semibold fs-6">Gunakan koin untuk mendapatkan diskon!</span>
+                    <button class="btn btn-tukar-koin">Tukar Koin</button>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function loadComponent(id, file, callback) {
+            fetch(file)
+                .then(res => res.text())
+                .then(html => {
+                    document.getElementById(id).innerHTML = html;
+                    if (callback) callback();
+                });
+        }
+
+        // Manggil menu.html dan header.html
+        loadComponent('sidebar', '../components/menu.html');
+        loadComponent('header', '../components/header.html', () => {
+            const headerEl = document.getElementById('header');
+            const heading = headerEl.querySelector('h1, h2, h3, h4, .title');
+            const subtitle = headerEl.querySelector('p, span, small, .subtitle');
+            if (heading) heading.textContent = 'Katalog Produk';
+            if (subtitle) subtitle.textContent = 'Produk sabun daur ulang dari minyak jelantah';
+        });
+
+        // Interaksi Filter Kategori
+        const filterBtns = document.querySelectorAll('.btn-filter');
+        const productItems = document.querySelectorAll('.product-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                productItems.forEach(item => {
+                    if (filterValue === 'semua' || item.getAttribute('data-category') === filterValue) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Interaksi Pencarian Produk
+        const searchInput = document.getElementById('searchInput');
+        searchInput.addEventListener('input', (e) => {
+            const keyword = e.target.value.toLowerCase();
+            productItems.forEach(item => {
+                const title = item.querySelector('.product-title').textContent.toLowerCase();
+                item.style.display = title.includes(keyword) ? 'block' : 'none';
+            });
+        });
+
+        // Interaksi Tombol Beli
+        const beliBtns = document.querySelectorAll('.btn-beli');
+        beliBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const card = e.target.closest('.product-card');
+                const title = card.querySelector('.product-title').textContent;
+                const price = card.querySelector('.product-price').textContent;
+                alert(`Produk "${title}" (${price}) berhasil dipilih!`);
+            });
+        });
+
+        // Interaksi Tombol Tukar Koin
+        const tukarKoinBtn = document.querySelector('.btn-tukar-koin');
+        if (tukarKoinBtn) {
+            tukarKoinBtn.addEventListener('click', () => {
+                alert('Halaman/modal penukaran koin dibuka!');
+            });
+        }
+    </script>
 </body>
 </html>
