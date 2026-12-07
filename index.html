@@ -1,12 +1,114 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Homepage</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <h1>Welcome to the Homepage</h1>
-    <p>This is the main landing page of our website.</p>
+
+<body class="bg-white">
+    <div id="navbar"></div>
+        <main>
+            <section class="container my-3">
+                <div
+                    class="hero-banner rounded-4 d-flex flex-column justify-content-center align-items-center text-white text-center p-4 p-md-5">
+                    <h1 class="display-5 fw-bold mb-3">Ubah Minyak Jelantah<br>Menjadi Manfaat</h1>
+                    <p class="hero-subtitle mb-4">
+                        Satu langkah kecil untuk bumi yang lebih bersih.<br>
+                        Jangan buang minyak jelantah sembarangan. Kumpulkan minyak jelantahmu bersama Jelabun dan ubah
+                        limbah menjadi produk baru yang penuh makna.
+                    </p>
+                    <a href="dashboard.html" class="btn btn-outline-light btn-jelabun rounded-pill px-4 py-2">Mulai
+                        Sekarang</a>
+                </div>
+            </section>
+
+            <section class="container my-5">
+                <div class="border rounded-4 py-5 px-4 text-center bg-white">
+                    <h2 class="fw-bold mb-2">Cara Kerja Jelabun</h2>
+                    <p class="text-muted mb-5"> Tiga langkah mudah untuk berkontribusi pada lingkungan yang lebih bersih.
+                    </p>
+
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-md-4 px-4">
+                            <div class="step-icon-box mx-auto mb-3">
+                                <img src="assets/icon/droplet.svg" alt="Kumpulkan Minyak" width="28" height="28">
+                            </div>
+
+                            <p class="fw-bold text-muted mb-1">01</p>
+                            <h3 class="h5 fw-bold mb-2">Kumpulkan Minyak</h3>
+                            <p class="text-muted small mb-0">Kumpulkan minyak jelantah bekas memasak di rumah atau bisnis
+                                Anda ke dalam wadah tertutup.</p>
+                        </div>
+
+                        <div class="col-md-4 px-4">
+                            <div class="step-icon-box mx-auto mb-3">
+                                <img src="assets/icon/package.svg" alt="Setor ke Jelabun" width="28" height="28">
+                            </div>
+
+                            <p class="fw-bold text-muted mb-1">02</p>
+                            <h3 class="h5 fw-bold mb-2">Setor ke Jelabun</h3>
+                            <p class="text-muted small mb-0">Setor minyak jelantah ke titik pengumpulan terdekat atau
+                                jadwalkan penjemputan.</p>
+                        </div>
+
+                        <div class="col-md-4 px-4">
+                            <div class="step-icon-box mx-auto mb-3">
+                                <img src="assets/icon/recycle.svg" alt="Daur Ulang" width="28" height="28">
+                            </div>
+                            <p class="fw-bold text-muted mb-1">03</p>
+                            <h3 class="h5 fw-bold mb-2">Daur Ulang</h3>
+                            <p class="text-muted small mb-0">Minyak jelantah diolah menjadi sabun batang dan sabun cair
+                                ramah lingkungan.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="container my-5">
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold mb-2">Dampak Nyata Jelabun</h2>
+                    <p class="text-muted">Bersama masyarakat, kita mewujudkan lingkungan yang bersih dan berkelanjutan.</p>
+                </div>
+
+                <div class="row g-4 text-center text-white">
+                    <div class="col-md-4">
+                        <div class="impact-card rounded-4 p-4 h-100">
+                            <h3 class="display-6 fw-bold mb-2">1.250+ L</h3>
+                            <h4 class="h6 text-dampak fw-bold mb-2">Minyak Jelantah Terkumpul</h4>
+                            <p class="small mb-0">Mencegah pencemaran air dan tanah akibat limbah minyak bekas
+                                yang terbuang sia-sia.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="impact-card rounded-4 p-4 h-100">
+                            <h3 class="display-6 fw-bold mb-2">3.400+ pcs</h3>
+                            <h4 class="h6 text-dampak fw-bold mb-2">Sabun Ramah Lingkungan Dihasilkan</h4>
+                            <p class="small mb-0">Diolah menjadi sabun batang dan sabun cair berkualitas untuk
+                                kebutuhan harian.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="impact-card rounded-4 p-4 h-100">
+                            <h3 class="display-6 fw-bold mb-2">450+ orang</h3>
+                            <h4 class="h6 text-dampak fw-bold mb-2">Kontributor Aktif</h4>
+                            <p class="small mb-0">Masyarakat yang terlibat dalam program pengumpulan dan daur
+                                ulang minyak jelantah.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+    <div id="footer"></div>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/homepage.js"></script>
 </body>
+
 </html>

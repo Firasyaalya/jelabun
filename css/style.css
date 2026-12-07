@@ -68,7 +68,8 @@ body {
   background-color: var(--color-fern);
 }
 
-// datepicker
+/* datepicker */
+
 .custom-date-input {
   background-color: var(---color-dust-gray); 
   border: 1px solid var(--font-color-gray);
@@ -86,7 +87,6 @@ body {
   box-shadow: 0 0 0 0.2rem rgba(58, 90, 64, 0.15);
 }
 
-/* Mengatur posisi & tampilan ikon kalender bawaan browser saat type berubah menjadi date */
 .custom-date-input::-webkit-calendar-picker-indicator {
   cursor: pointer;
   width: 20px;
@@ -102,8 +102,78 @@ body {
   text-decoration: none;
 }
 
-<<<<<<< HEAD
-// Header
-=======
+/* == HOMEPAGE == */
 /* Header */ 
->>>>>>> b7412f2f0c6550cce3cbaf2e86ee36941dda5dca
+.btn-login {
+  border: 1px solid var(--color-dust-gray);
+  color: var(--color-secondary);
+  background-color: #ffffff;
+}
+
+.btn-login:hover {
+  background-color: var(--color-dust-gray);
+  color: var(--color-secondary);
+}
+
+.btn-jelabun {
+  background-color: var(--color-secondary);
+  color: #ffffff;
+}
+
+.btn-jelabun:hover {
+  background-color: var(--color-fern);
+  color: #ffffff;
+}
+
+/* Footer */
+.social-box {
+  width: 36px;
+  height: 36px;
+  background-color: var(--color-secondary);
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.social-box:hover {
+  background-color: var(--color-fern);
+}
+
+/* Hero section */
+.hero-banner {
+  min-height: 360px;
+  background-image:
+    linear-gradient(
+      color-mix(in srgb, var(--color-secondary) 60%, transparent),
+      color-mix(in srgb, var(--color-secondary) 60%, transparent)),
+    url('../assets/images/sabun0.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-subtitle {
+  max-width: 600px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* isi homepage */
+.step-icon-box {
+  width: 56px;
+  height: 56px;
+  background-color: var(--color-fern);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.impact-card {
+  background-color: var(--color-primary);
+}
+
+.text-dampak {
+  color: #fff7cd;
+}
