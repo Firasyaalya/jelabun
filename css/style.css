@@ -63,7 +63,6 @@ body {
 }
 
 // datepicker
-
 .custom-date-input {
   background-color: var(---color-dust-gray); 
   border: 1px solid var(--font-color-gray);
@@ -81,7 +80,6 @@ body {
   box-shadow: 0 0 0 0.2rem rgba(58, 90, 64, 0.15);
 }
 
-/* Mengatur posisi & tampilan ikon kalender bawaan browser saat type berubah menjadi date */
 .custom-date-input::-webkit-calendar-picker-indicator {
   cursor: pointer;
   width: 20px;
@@ -97,8 +95,127 @@ body {
   text-decoration: none;
 }
 
-<<<<<<< HEAD
-// Header
-=======
-/* Header */ 
->>>>>>> b7412f2f0c6550cce3cbaf2e86ee36941dda5dca
+/* KATALOG */
+/* Filter Pills & Search Bar */
+.btn-filter {
+    border-radius: 50px;
+    padding: 8px 24px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 1px solid #ced4da;
+    background-color: #ffffff;
+    color: #333333;
+    transition: all 0.2s ease;
+}
+
+.btn-filter:hover {
+    border-color: #5b7c5a;
+    color: #5b7c5a;
+}
+
+.btn-filter.active {
+    background-color: #5b7c5a;
+    border-color: #5b7c5a;
+    color: #ffffff;
+}
+
+.search-box {
+    background-color: #e6ebe4;
+    border: 1px solid #758e74;
+    border-radius: 50px;
+    padding: 6px 18px;
+    width: 260px;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    color: #3d523c;
+    width: 100%;
+}
+
+.search-box input::placeholder {
+    color: #6b7d6a;
+}
+
+/* Kartu Produk */
+.product-card {
+    border: none;
+    border-radius: 24px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+}
+
+.product-img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.product-title {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #1e1e1e;
+    margin-bottom: 2px;
+}
+
+.product-desc {
+    font-size: 0.78rem;
+    color: #777777;
+    margin-bottom: 16px;
+}
+
+.product-price {
+    font-weight: 500;
+    font-size: 1rem;
+    color: #222222;
+}
+
+.btn-beli {
+    background-color: #3f5842;
+    color: #ffffff;
+    border-radius: 50px;
+    padding: 5px 26px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border: none;
+    transition: background-color 0.2s ease;
+}
+
+.btn-beli:hover {
+    background-color: #2f4332;
+    color: #ffffff;
+}
+
+/* Banner Tukar Koin */
+.promo-banner {
+    background-color: #374f3b;
+    border-radius: 50px;
+    padding: 16px 32px;
+    color: #ffffff;
+}
+
+.btn-tukar-koin {
+    background-color: #9ba88c;
+    color: #ffffff;
+    border-radius: 50px;
+    padding: 8px 28px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: none;
+    transition: background-color 0.2s ease;
+}
+
+.btn-tukar-koin:hover {
+    background-color: #879677;
+    color: #ffffff;
+}
+
