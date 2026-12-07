@@ -12,12 +12,8 @@
 </head>
 <body>
     <div class="d-flex min-vh-100">
-        <!-- Sidebar -->
         <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
-
-        <!-- Konten Kanan -->
         <main class="flex-grow-1 d-flex flex-column">
-            <!-- Header -->
             <header id="header"></header>
 
             <!-- Isi Katalog Produk -->
@@ -40,8 +36,6 @@
 
                 <!-- Grid Kartu Produk -->
                 <div class="row g-4 mb-5" id="productGrid">
-                    
-                    <!-- Produk 1 (sabun1) -->
                     <div class="col-12 col-md-6 col-lg-4 product-item" data-category="sabun-piring">
                         <div class="card product-card h-100">
                             <img src="assets/images/sabun1.jpg" class="product-img" alt="Sabun Piring Batang Aroma Jeruk Nipis – Eco-Dish Bar Lime">
@@ -56,7 +50,6 @@
                         </div>
                     </div>
 
-                    <!-- Produk 2 (sabun2) -->
                     <div class="col-12 col-md-6 col-lg-4 product-item" data-category="sabun-piring">
                         <div class="card product-card h-100">
                             <img src="assets/images/sabun2.jpg" class="product-img" alt="Sabun Piring Batang Aroma Lemon – Eco-Dish Bar Zesty Lemon">
@@ -71,7 +64,6 @@
                         </div>
                     </div>
 
-                    <!-- Produk 3 (sabun3) -->
                     <div class="col-12 col-md-6 col-lg-4 product-item" data-category="sabun-piring">
                         <div class="card product-card h-100">
                             <img src="assets/images/sabun3.jpg" class="product-img" alt="Sabun Piring Batang Aroma Apel – Eco-Dish Bar Green Apple">
@@ -86,7 +78,6 @@
                         </div>
                     </div>
 
-                    <!-- Produk 4 (sabun4) -->
                     <div class="col-12 col-md-6 col-lg-4 product-item" data-category="sabun-pakaian">
                         <div class="card product-card h-100">
                             <img src="assets/images/sabun4.jpg" class="product-img" alt="Sabun Baju Cair Aroma Akasia – Eco-Laundry Liquid Fresh Acacia">
@@ -101,7 +92,6 @@
                         </div>
                     </div>
 
-                    <!-- Produk 5 (sabun5) -->
                     <div class="col-12 col-md-6 col-lg-4 product-item" data-category="sabun-pakaian">
                         <div class="card product-card h-100">
                             <img src="assets/images/sabun5.jpg" class="product-img" alt="Sabun Baju Cair Aroma White Musk – Eco-Laundry Liquid Soft Musk">
@@ -116,7 +106,6 @@
                         </div>
                     </div>
 
-                    <!-- Produk 6 (sabun6) -->
                     <div class="col-12 col-md-6 col-lg-4 product-item" data-category="paket">
                         <div class="card product-card h-100">
                             <img src="assets/images/sabun6.jpg" class="product-img" alt="Paket Sabun Piring Bar (Isi 3 Varian) – Trio Eco-Dish Bar Bundle">
@@ -154,10 +143,9 @@
                 });
         }
 
-        // Load sidebar & header
+        // Manggil menu.html dan header.html
         loadComponent('sidebar', '../components/menu.html');
         loadComponent('header', '../components/header.html', () => {
-            // Mengubah teks header default ("Setor Jelantah") menjadi "Katalog Produk"
             const headerEl = document.getElementById('header');
             const heading = headerEl.querySelector('h1, h2, h3, h4, .title');
             const subtitle = headerEl.querySelector('p, span, small, .subtitle');
@@ -171,7 +159,6 @@
 
         filterBtns.forEach(btn => {
             btn.addEventListener('click', () => {
-                // Hapus class active dari semua tombol
                 filterBtns.forEach(b => b.classList.remove('active'));
                 btn.classList.add('active');
 
