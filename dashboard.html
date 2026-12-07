@@ -11,18 +11,12 @@
 
 <body>
     <div class="d-flex min-vh-100">
-        <!-- Sidebar -->
         <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
 
-        <!-- Konten Utama Kanan -->
         <main class="flex-grow-1">
-            <!-- Header -->
             <header id="header"></header>
 
-            <!-- Isi Dashboard -->
             <div class="dashboard-wrapper my-5" style="margin-left: 50px; width: 956px;">
-
-                <!-- 1. CARD SAMBUTAN -->
                 <div class="welcome-card rounded-4 p-4 px-5 mb-4 d-flex justify-content-between align-items-center text-white">
                     <div>
                         <p class="mb-1" style="font-size: 14px; opacity: 0.9;">Selamat Datang Kembali</p>
@@ -39,7 +33,6 @@
                     </div>
                 </div>
 
-                <!-- 2. STATISTIK & TIPS EDUKASI -->
                 <div class="row g-3 mb-4">
 
                     <!-- Total Setor Jelantah -->
@@ -103,8 +96,7 @@
                     </div>
 
                 </div>
-
-                <!-- 3. RIWAYAT SETOR JELANTAH -->
+                <!-- Riwayat Setor Jelantah -->
                 <div class="card rounded-4 p-4 border">
                     <h5 class="mt-1 mb-3">Riwayat Setor Jelantah</h5>
                     <table class="table mb-0">
@@ -148,10 +140,9 @@
                 });
         }
 
-        // Memuat sidebar menu dari folder components
+
         loadComponent('sidebar', 'components/menu.html');
 
-        // Memuat header dari folder components judul dan subjudul
         loadComponent('header', 'components/header.html', function () {
             const titleEl = document.querySelector('#header .h3-header');
             const subEl = document.querySelector('#header .text-minyak');
