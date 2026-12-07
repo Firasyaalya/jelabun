@@ -1,11 +1,164 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard</title>
+    <title>Dashboard - JELABUN</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    
+    <div class="d-flex min-vh-100">
+        <!-- Sidebar -->
+        <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
+
+        <!-- Konten Utama Kanan -->
+        <main class="flex-grow-1">
+            <!-- Header -->
+            <header id="header"></header>
+
+            <!-- Isi Dashboard -->
+            <div class="dashboard-wrapper my-5" style="margin-left: 50px; width: 956px;">
+
+                <!-- 1. CARD SAMBUTAN -->
+                <div class="welcome-card rounded-4 p-4 px-5 mb-4 d-flex justify-content-between align-items-center text-white">
+                    <div>
+                        <p class="mb-1" style="font-size: 14px; opacity: 0.9;">Selamat Datang Kembali</p>
+                        <h2 class="fw-bold mb-1" style="font-size: 30px;">Bayu</h2>
+                        <p class="mb-0" style="font-size: 13px; opacity: 0.85;">Member Sejak Januari 2026</p>
+                    </div>
+
+                    <div class="text-end">
+                        <p class="mb-1" style="font-size: 14px; opacity: 0.9;">Total Koin Anda</p>
+                        <h2 class="fw-bold mb-0 d-flex align-items-center justify-content-end gap-2" style="font-size: 32px;">
+                            1.250
+                            <span style="font-size: 20px; font-weight: 400;">©</span>
+                        </h2>
+                    </div>
+                </div>
+
+                <!-- 2. STATISTIK & TIPS EDUKASI -->
+                <div class="row g-3 mb-4">
+
+                    <!-- Total Setor Jelantah -->
+                    <div class="col-md-3">
+                        <div class="card rounded-4 p-3 h-100 border">
+                            <div class="stat-circle-icon mb-3" style="background-color: var(--color-fern);">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 3.5C12 3.5 6.5 9.5 6.5 14C6.5 17.04 8.96 19.5 12 19.5C15.04 19.5 17.5 17.04 17.5 14C17.5 9.5 12 3.5 12 3.5Z"></path>
+                                    <circle cx="18.5" cy="6.5" r="1"></circle>
+                                </svg>
+                            </div>
+                            <div class="d-flex align-items-baseline gap-2">
+                                <span class="fw-bold" style="font-size: 28px; color: #111827;">7.3</span>
+                                <span style="font-size: 14px; color: var(--font-color-gray);">liter</span>
+                            </div>
+                            <p class="mb-0 mt-1" style="font-size: 13px; color: #1f2937;">Total Setor Jelantah</p>
+                        </div>
+                    </div>
+
+                    <!-- Total Setor Bulan Ini -->
+                    <div class="col-md-3">
+                        <div class="card rounded-4 p-3 h-100 border">
+                            <div class="stat-circle-icon mb-3" style="background-color: var(--color-dry-sage);">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="9" y1="7" x2="20" y2="7"></line>
+                                    <line x1="9" y1="12" x2="20" y2="12"></line>
+                                    <line x1="9" y1="17" x2="20" y2="17"></line>
+                                    <polyline points="4 7 5 8 7 6"></polyline>
+                                    <polyline points="4 12 5 13 7 11"></polyline>
+                                    <polyline points="4 17 5 18 7 16"></polyline>
+                                </svg>
+                            </div>
+                            <div class="d-flex align-items-baseline gap-2">
+                                <span class="fw-bold" style="font-size: 28px; color: #111827;">2</span>
+                                <span style="font-size: 14px; color: var(--font-color-gray);">kali</span>
+                            </div>
+                            <p class="mb-0 mt-1" style="font-size: 13px; color: #1f2937;">Total Setor Bulan Ini</p>
+                        </div>
+                    </div>
+
+                    <!-- Tips dan Edukasi -->
+                    <div class="col-md-6">
+                        <div class="card rounded-4 p-3 h-100 border">
+                            <p class="fw-semibold mb-2" style="font-size: 13px; color: #1f2937;">Tips dan Edukasi</p>
+                            <div class="row g-2 flex-grow-1">
+                                <div class="col-6">
+                                    <div class="border rounded-3 p-3 h-100 d-flex flex-column justify-content-between">
+                                        <span class="badge rounded-pill align-self-start px-3 py-1" style="background-color: var(--color-primary); font-weight: 500; font-size: 11px;">Edukasi</span>
+                                        <p class="fw-semibold mb-0 mt-3" style="font-size: 12.5px; color: #111827;">Bahaya Minyak Jelantah!!</p>
+                                    </div>
+                                </div>
+
+                                <div class="col-6">
+                                    <div class="border rounded-3 p-3 h-100 d-flex flex-column justify-content-between">
+                                        <span class="badge rounded-pill align-self-start px-3 py-1" style="background-color: var(--color-primary); font-weight: 500; font-size: 11px;">Tips</span>
+                                        <p class="fw-semibold mb-0 mt-3" style="font-size: 12.5px; color: #111827;">Cara Simpan Minyak Jelantah</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 3. RIWAYAT SETOR JELANTAH -->
+                <div class="card rounded-4 p-4 border">
+                    <h5 class="mt-1 mb-3">Riwayat Setor Jelantah</h5>
+                    <table class="table mb-0">
+                        <thead>
+                            <tr>
+                                <th scope="col">Tanggal</th>
+                                <th scope="col">Volume</th>
+                                <th scope="col">Koin</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">16/11/26</th>
+                                <td>5 Liter</td>
+                                <td style="color: var(--color-fern); font-weight: 500;">+25</td>
+                                <td>Diterima</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">07/11/26</th>
+                                <td>5 Liter</td>
+                                <td style="color: var(--color-fern); font-weight: 500;">+25</td>
+                                <td>Diterima</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function loadComponent(id, file, callback) {
+            fetch(file)
+                .then(res => res.text())
+                .then(html => {
+                    document.getElementById(id).innerHTML = html;
+                    if (callback) callback();
+                });
+        }
+
+        // Memuat sidebar menu dari folder components
+        loadComponent('sidebar', 'components/menu.html');
+
+        // Memuat header dari folder components judul dan subjudul
+        loadComponent('header', 'components/header.html', function () {
+            const titleEl = document.querySelector('#header .h3-header');
+            const subEl = document.querySelector('#header .text-minyak');
+            if (titleEl) titleEl.textContent = 'Dashboard';
+            if (subEl) subEl.textContent = 'Selamat Datang Kembali, User!';
+        });
+    </script>
 </body>
+
 </html>
