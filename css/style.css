@@ -34,6 +34,12 @@ body {
   color: #ffffff;
 }
 
+.text-nav-item {
+  font-size: 24px;
+  font-weight: 400;
+  color: #ffffff;
+}
+
 /* Header */
 .header {
   background-color: #ffffff;
