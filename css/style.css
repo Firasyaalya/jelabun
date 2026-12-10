@@ -632,3 +632,52 @@ body {
   color: var(--color-fern);
   font-weight: 500;
 }
+
+/* AKUN */
+.profile-page-bg {
+  background-color: var(--neutral-warm-50);
+}
+
+.profile-page-bg .container-fluid .card {
+  background-color: #ffffff;
+  border: 1px solid var(--neutral-gray-200);
+}
+
+.profile-photo-circle {
+  width: 120px;
+  height: 120px;
+  background-color: var(--secondary-green-100);
+  border: 1px solid var(--secondary-green-300);
+}
+
+.profile-page-bg .container-fluid .card a {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-button);
+  font-weight: var(--font-weight-medium);
+  color: var(--neutral-gray-800);
+  transition: color 0.2s ease;
+}
+
+.profile-page-bg .container-fluid .card a:hover {
+  color: var(--secondary-green-500);
+}
+
+.profile-page-bg .container-fluid .list-group {
+  border: 1px solid var(--neutral-gray-200);
+  overflow: hidden;
+}
+
+.profile-page-bg .container-fluid .list-group-item {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-body);
+  color: var(--neutral-gray-800);
+  background-color: #ffffff;
+  border: none;
+  border-bottom: 1px solid var(--neutral-gray-200);
+}
+
+.profile-page-bg .container-fluid .list-group-item:last-child {
+  border-bottom: none;
+}
