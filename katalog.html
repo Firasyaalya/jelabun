@@ -18,11 +18,8 @@
         <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
         <main class="flex-grow-1 d-flex flex-column">
             <header id="header"></header>
-
-            <!-- Isi Katalog Produk -->
             <div class="container-fluid px-4 py-4">
                 
-                <!-- Baris Filter & Pencarian -->
                 <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
                     <div class="d-flex flex-wrap gap-2" id="filter-buttons">
                         <button class="btn btn-filter active" data-filter="semua">semua</button>
@@ -37,7 +34,6 @@
                     </div>
                 </div>
 
-                <!-- Grid Kartu Produk -->
                 <div class="row g-4 mb-5" id="productGrid">
                     <div class="col-12 col-md-6 col-lg-4 product-item" data-category="sabun-piring">
                         <div class="card product-card h-100">
@@ -125,7 +121,6 @@
 
                 </div>
 
-                <!-- Banner Tukar Koin di Bagian Bawah -->
                 <div class="promo-banner d-flex flex-wrap justify-content-between align-items-center gap-3">
                     <span class="fw-semibold fs-6">Gunakan koin untuk mendapatkan diskon!</span>
                     <button class="btn btn-tukar-koin">Tukar Koin</button>
@@ -146,7 +141,6 @@
                 });
         }
 
-        // Manggil menu.html dan header.html
         loadComponent('sidebar', '../components/menu.html');
         loadComponent('header', '../components/header.html', () => {
             const headerEl = document.getElementById('header');
@@ -156,7 +150,6 @@
             if (subtitle) subtitle.textContent = 'Produk sabun daur ulang dari minyak jelantah';
         });
 
-        // Interaksi Filter Kategori
         const filterBtns = document.querySelectorAll('.btn-filter');
         const productItems = document.querySelectorAll('.product-item');
 
@@ -177,7 +170,6 @@
             });
         });
 
-        // Interaksi Pencarian Produk
         const searchInput = document.getElementById('searchInput');
         searchInput.addEventListener('input', (e) => {
             const keyword = e.target.value.toLowerCase();
@@ -187,7 +179,6 @@
             });
         });
 
-        // Interaksi Tombol Beli
         const beliBtns = document.querySelectorAll('.btn-beli');
         beliBtns.forEach(btn => {
             btn.addEventListener('click', (e) => {
@@ -198,7 +189,6 @@
             });
         });
 
-        // Interaksi Tombol Tukar Koin
         const tukarKoinBtn = document.querySelector('.btn-tukar-koin');
         if (tukarKoinBtn) {
             tukarKoinBtn.addEventListener('click', () => {
