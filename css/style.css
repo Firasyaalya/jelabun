@@ -167,7 +167,7 @@ body {
   margin-right: 20px;
 }
 
-/* == HOMEPAGE == */
+/* HOMEPAGE */
 /* Header */ 
 .btn-login {
   border: 1px solid var(--neutral-warm-200);
@@ -397,7 +397,6 @@ body {
   max-width: 1050px;
 }
 
-/* Kartu Formulir & Kartu Riwayat */
 .form-setor-card,
 .table-riwayat {
   background-color: #ffffff;
@@ -416,7 +415,6 @@ body {
   margin-right: 40px;
 }
 
-/* Judul Kartu & Label Form */
 .setor-card-title {
   font-family: var(--font-family-base);
   font-size: var(--font-size-h3);
@@ -434,7 +432,6 @@ body {
   margin-bottom: 6px;
 }
 
-/* Input, Select, dan Textarea */
 .setor-input,
 .setor-textarea {
   font-family: var(--font-family-base);
@@ -465,7 +462,6 @@ body {
   color: var(--neutral-gray-900);
 }
 
-/* Akhiran "L" pada input Volume Minyak */
 .input-unit-suffix {
   position: absolute;
   right: 18px;
@@ -477,14 +473,12 @@ body {
   pointer-events: none;
 }
 
-/* Hilangkan panah spinner bawaan input number */
 .setor-input[type="number"]::-webkit-inner-spin-button,
 .setor-input[type="number"]::-webkit-outer-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
 
-/* Datepicker */
 .custom-date-input::-webkit-calendar-picker-indicator {
   cursor: pointer;
   width: 18px;
@@ -509,7 +503,6 @@ body {
   color: #ffffff;
 }
 
-/* Tabel Riwayat Setor Jelantah */
 .table-setor thead th {
   font-size: var(--font-size-button);
   font-weight: var(--font-weight-medium);
