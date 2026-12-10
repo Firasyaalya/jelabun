@@ -535,6 +535,10 @@ body {
   font-weight: var(--font-weight-semibold);
 }
 
+/* DASHBOARD */
+.nav-list .nav-item a,
+.nav-list .nav-item a:visited {
+  color: #ffffff;
   font-size: 24px;
   font-weight: 400;
   text-decoration: none;
