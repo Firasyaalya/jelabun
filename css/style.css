@@ -166,51 +166,7 @@ body {
   margin-right: 20px;
 }
 
-// Tabel di Halaman Riwayat
-.table-riwayat {
-  margin-left: 50px;
-}
-
-.btn {
-  background-color: var(--color-fern);
-}
-
-/* datepicker */
-
-// datepicker
-.custom-date-input {
-  background-color: var(---color-dust-gray); 
-  border: 1px solid var(--font-color-gray);
-  color: var(--color-secondary);
-  font-family: 'Inter', sans-serif;
-}
-
-.custom-date-input::placeholder {
-  color: var(--font-color-gray);
-}
-
-.custom-date-input:focus {
-  background-color: #ffffff;
-  border-color: var(--color-primary);
-  box-shadow: 0 0 0 0.2rem rgba(58, 90, 64, 0.15);
-}
-
-.custom-date-input::-webkit-calendar-picker-indicator {
-  cursor: pointer;
-  width: 20px;
-  height: 20px;
-  display: block;
-}
-
-.nav-list .nav-item a,
-.nav-list .nav-item a:visited {
-  color: #ffffff;
-  font-size: 24px;
-  font-weight: 400;
-  text-decoration: none;
-}
-
-/* == HOMEPAGE == */
+/* HOMEPAGE  */
 /* Header */ 
 .btn-login {
   border: 1px solid var(--color-dust-gray);
@@ -410,3 +366,146 @@ body {
     color: #ffffff;
 }
 
+/* SETOR JELANTAH */
+.setor-content-wrapper {
+  max-width: 1050px;
+}
+
+/* Kartu Formulir & Kartu Riwayat */
+.form-setor-card,
+.table-riwayat {
+  background-color: #ffffff;
+  border: 1px solid var(--neutral-gray-300);
+  border-radius: 16px;
+}
+
+.form-setor-card {
+  width: 600px;
+  max-width: 100%;
+}
+
+.table-riwayat {
+  width: 956px;
+  max-width: 100%;
+  margin-right: 40px;
+}
+
+/* Judul Kartu & Label Form */
+.setor-card-title {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-h3);
+  color: var(--neutral-gray-800);
+}
+
+.setor-label {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-button);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-button);
+  color: var(--neutral-gray-800);
+  margin-bottom: 6px;
+}
+
+/* Input, Select, dan Textarea */
+.setor-input,
+.setor-textarea {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-regular);
+  color: var(--neutral-gray-800);
+  background-color: var(--neutral-gray-100);
+  border: 1px solid var(--secondary-purple-400);
+  padding: 10px 18px;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.setor-textarea {
+  border-radius: 16px;
+  resize: none;
+}
+
+.setor-input::placeholder,
+.setor-textarea::placeholder {
+  color: var(--neutral-gray-400);
+}
+
+.setor-input:focus,
+.setor-textarea:focus {
+  background-color: #ffffff;
+  border-color: var(--primary-400);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary-400) 15%, transparent);
+  color: var(--neutral-gray-900);
+}
+
+/* Akhiran "L" pada input Volume Minyak */
+.input-unit-suffix {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-semibold);
+  color: var(--neutral-gray-800);
+  pointer-events: none;
+}
+
+/* Hilangkan panah spinner bawaan input number */
+.setor-input[type="number"]::-webkit-inner-spin-button,
+.setor-input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Datepicker */
+.custom-date-input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+.btn-kirim-setoran {
+  background-color: var(--primary-400);
+  color: #ffffff;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-button);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-button);
+  padding: 12px 24px;
+  border: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-kirim-setoran:hover,
+.btn-kirim-setoran:focus {
+  background-color: var(--primary-500);
+  color: #ffffff;
+}
+
+/* Tabel Riwayat Setor Jelantah */
+.table-setor thead th {
+  font-size: var(--font-size-button);
+  font-weight: var(--font-weight-medium);
+  color: var(--neutral-gray-800);
+  border-bottom: 1px solid var(--neutral-gray-200);
+  padding: 12px 8px;
+}
+
+.table-setor tbody td {
+  font-size: var(--font-size-button);
+  font-weight: var(--font-weight-regular);
+  color: var(--neutral-gray-800);
+  border-bottom: 1px solid var(--neutral-gray-200);
+  padding: 14px 8px;
+  vertical-align: middle;
+}
+
+.table-setor tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table-setor .text-koin {
+  color: var(--secondary-green-500);
+  font-weight: var(--font-weight-semibold);
+}

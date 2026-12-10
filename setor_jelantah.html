@@ -14,112 +14,129 @@
     ,100..900;1,100..900&family=VT323&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="d-flex min-vh-100">
+   <div class="d-flex min-vh-100">
         <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
 
         <main class="flex-grow-1">
             <header id="header"></header>
-            <div class="card-formulir row">
-            <div class="card form-setor-card rounded-4 p-4 my-5 mx-5" style="width: 600px; height: 700px;">
-                <!-- Formulir -->
-                <div class="card-header-setor-jelantah mt-3 mx-4">
-                    <h5>Formulir Setor Minyak Jelantah</h5>
-                </div>
-                <div class="card-body">
-                    <div class="mb-4">
-                        <label for="exampleFormControlInput1" class="form-label">Volume Minyak</label>
-                        <input type="email" class="form-control rounded-pill" id="exampleFormControlInput1" placeholder="Masukkan Volume Minyak dalam Liter">
-                    </div>
-                    <div class="mb-4">
-                        <label for="exampleFormControlInput1" class="form-label">Metode Pengumpulan</label>
-                            <select class="form-select form-control rounded-pill mb-3" aria-label="Default select example">
-                                <option selected>Pilih Metode Pengumpulan</option>
-                                <option value="1">Pick-Up</option>
-                                <option value="2">Drop-Off</option>
-                                <option value="3">Kolektif/Komunitas</option>
-                        </select>
-                    </div>
-                    <div class="mb-4">
-                        <label for="exampleFormControlInput1" class="form-label">Lokasi Pengumpulan</label>
-                            <select class="form-select form-control rounded-pill mb-3" aria-label="Default select example">
-                                <option selected>Pilih titik drop atau masukan alamat</option>
-                                <option value="1">Pick-Up</option>
-                                <option value="2">Drop-Off</option>
-                                <option value="3">Kolektif/Komunitas</option>
-                        </select>
-                    </div>
-                    <div class="mb-4">
-                    <label for="tanggalPengumpulan" class="form-label">Tanggal Pengumpulan</label>
-                        <div class="position-relative">
-                            <input 
-                            type="text" 
-                            id="tanggalPengumpulan" 
-                            class="form-control rounded-pill custom-date-input px-4 py-2" 
-                            placeholder="Pilih tanggal"
-                            onfocus="(this.type='date')"
-                            onblur="if(!this.value) this.type='text'">
+
+            <div class="setor-content-wrapper px-5 py-4">
+                <div class="d-flex flex-wrap align-items-start gap-4 row">
+                    
+                    <!-- Formulir Setor Minyak Jelantah -->
+                    <div class="card form-setor-card p-4 ">
+                        <div class="card-header-setor-jelantah mb-3 col">
+                            <h5 class="setor-card-title mb-0">Formulir Setor Minyak Jelantah</h5>
+                        </div>
+                        <div class="card-body p-0">
+                            <div class="mb-3">
+                                <label for="volumeMinyak" class="form-label setor-label">Volume Minyak</label>
+                                <div class="position-relative">
+                                    <input type="number" min="1" step="0.1" class="form-control setor-input rounded-pill pe-5" id="volumeMinyak" placeholder="Masukan Volume dalam Liter">
+                                    <span class="input-unit-suffix">L</span>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="metodePengumpulan" class="form-label setor-label">Metode Pengumpulan</label>
+                                <select id="metodePengumpulan" class="form-select setor-input rounded-pill" aria-label="Metode Pengumpulan">
+                                    <option selected disabled>Pilih Metode Pengumpulan</option>
+                                    <option value="1">Pick-Up</option>
+                                    <option value="2">Drop-Off</option>
+                                    <option value="3">Kolektif/Komunitas</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="lokasiPengumpulan" class="form-label setor-label">Lokasi Pengumpulan</label>
+                                <select id="lokasiPengumpulan" class="form-select setor-input rounded-pill" aria-label="Lokasi Pengumpulan">
+                                    <option selected disabled>Pilih titik drop atau masukan alamat</option>
+                                    <option value="1">Drop Point Bank Sampah Melati</option>
+                                    <option value="2">Drop Point Kantor Kelurahan</option>
+                                    <option value="3">Alamat Rumah (Pick-Up)</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="tanggalPengumpulan" class="form-label setor-label">Tanggal Pengumpulan</label>
+                                <div class="position-relative">
+                                    <input 
+                                        type="text" 
+                                        id="tanggalPengumpulan" 
+                                        class="form-control setor-input custom-date-input rounded-pill" 
+                                        placeholder="Pilih tanggal"
+                                        onfocus="(this.type='date')"
+                                        onblur="if(!this.value) this.type='text'">
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="catatanSetor" class="form-label setor-label">Catatan</label>
+                                <textarea class="form-control setor-textarea" id="catatanSetor" rows="3" placeholder="Tambahkan catatan jika diperlukan.."></textarea>
+                            </div>
+
+                            <div class="d-grid mt-2">
+                                <button class="btn btn-kirim-setoran rounded-pill" type="button">Kirim Setoran</button>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="mb-4">
-                        <label for="exampleFormControlTextarea1" class="form-label">Catatan</label>
-                        <textarea class="form-control" id="exampleFormControlTextarea1" 
-                        rows="3" placeholder="Tambahkan catatan jika diperlukan..."></textarea>
+                    <!-- Instruksi Setoran -->
+                    <div class="card card-instruksi p-4 rounded-4 col" style="width: 332px; height: 352px;">
+                        <div class="card-body p-2">
+                            <h5 class="card-title fw-bold mb-3">Instruksi Setoran</h5>
+                            <div class="d-flex align-items-start gap-3 mb-2">
+                                <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">1</span>
+                                <p class="instruksi-text mb-0">Simpan minyak jelantah dalam wadah bersih dan tertutup rapat.</p>
+                            </div>
+                            <div class="d-flex align-items-start gap-3 mb-2">
+                                <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">2</span>
+                                <p class="instruksi-text mb-0">Minimal setoran 1 liter minyak jelantah.</p>
+                            </div>
+                            <div class="d-flex align-items-start gap-3 mb-2">
+                                <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">3</span>
+                                <p class="instruksi-text mb-0">Pastikan minyak sudah dingin sebelum disetor.</p>
+                            </div>
+                            <div class="d-flex align-items-start gap-3 mb-2">
+                                <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">4</span>
+                                <p class="instruksi-text mb-0">Setiap 1 liter minyak = 10 koin Jelabun.</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="d-grid mt-4">
-                        <button class="btn btn-primary rounded-pill py-2" type="button">Submit</button>
+
+                </div>
+
+                <!-- Riwayat Setor Jelantah -->
+                <div class="card table-riwayat mt-4 p-4 row">
+                    <h5 class="setor-card-title mb-3">Riwayat Setor Jelantah</h5>
+                    <div class="table-responsive">
+                        <table class="table table-setor mb-0">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Tanggal</th>
+                                    <th scope="col">Volume</th>
+                                    <th scope="col">Koin</th>
+                                    <th scope="col">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>16/11/26</td>
+                                    <td>5 Liter</td>
+                                    <td class="text-koin">+25</td>
+                                    <td>Diterima</td>
+                                </tr>
+                                <tr>
+                                    <td>7/11/26</td>
+                                    <td>5 Liter</td>
+                                    <td class="text-koin">+25</td>
+                                    <td>Diterima</td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
                 </div>
-            </div>
-            <!-- Instruksi -->
-            <div class="card card-instruksi p-4 my-5 rounded-4" style="width: 332px; height: 352px;">
-                <div class="card-body p-2">
-                    <h5 class="card-title fw-bold mb-3">Instruksi Setoran</h5>
-                        <div class="d-flex align-items-start gap-3 mb-2">
-                            <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">1</span>
-                            <p class="instruksi-text mb-0">Simpan minyak jelantah dalam wadah bersih dan tertutup rapat.</p>
-                        </div>
-                        <div class="d-flex align-items-start gap-3 mb-2">
-                            <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">2</span>
-                            <p class="instruksi-text mb-0">Minimal setoran 1 liter minyak jelantah.</p>
-                        </div>
-                        <div class="d-flex align-items-start gap-3 mb-2">
-                            <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">3</span>
-                            <p class="instruksi-text mb-0">Pastikan minyak sudah dingin sebelum disetor.</p>
-                        </div>
-                        <div class="d-flex align-items-start gap-3 mb-2">
-                            <span class="badge-step d-flex align-items-center justify-content-center flex-shrink-0">4</span>
-                            <p class="instruksi-text mb-0">Setiap 1 liter minyak = 10 koin Jelabun.</p>
-                        </div>
                 </div>
-            </div>
-            <!-- Riwayat -->
-             <div class="card table-riwayat rounded-4 p-4 my-1 mx-5" style="width: 956px;">
-                <table class="table">
-                    <h5 class="mt-1 mb-3">Riwayat Setor Jelantah</h5>
-                    <thead>
-                        <th scope="col">Tanggal</th>
-                        <th scope="col">Volume</th>
-                        <th scope="col">Koin</th>
-                        <th scope="col">Status</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                        <th scope="row">16/11/26</th>
-                        <td>5 Liter</td>
-                        <td style="color: var(--color-fern); font-weight: 500;">+25</td>
-                        <td>Diterima</td>
-                        </tr>
-                        <tr>
-                        <th scope="row">07/11/26</th>
-                        <td>5 Liter</td>
-                        <td style="color: var(--color-fern); font-weight: 500;">+25</td>
-                        <td>Diterima</td>
-                        </tr>
-                    </tbody>
-                    </table>
-             </div>
             </div>
         </main>
     </div>
@@ -140,3 +157,5 @@
     </script>
 </body>
 </html>
+
+
