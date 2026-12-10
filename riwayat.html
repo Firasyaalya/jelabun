@@ -16,37 +16,55 @@
 <body>
     <div class="d-flex min-vh-100">
         <aside id="sidebar" class="sidebar-container flex-shrink-0"></aside>
+
         <main class="flex-grow-1">
             <header id="header"></header>
-             <div class="card table-riwayat rounded-4 p-4 mt-5 my-5 mx-5" style="width: 956px;">
-                <table class="table">
-                    <h5 class="mt-1 mb-3">Riwayat Setor Jelantah</h5>
-                    <thead>
-                        <th scope="col">Tanggal</th>
-                        <th scope="col">Volume</th>
-                        <th scope="col">Koin</th>
-                        <th scope="col">Status</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                        <th scope="row">16/11/26</th>
-                        <td>5 Liter</td>
-                        <td style="color: var(--color-fern); font-weight: 500;">+25</td>
-                        <td>Diterima</td>
-                        </tr>
-                        <tr>
-                        <th scope="row">07/11/26</th>
-                        <td>5 Liter</td>
-                        <td style="color: var(--color-fern); font-weight: 500;">+25</td>
-                        <td>Diterima</td>
-                        </tr>
-                    </tbody>
-                    </table>
-             </div>
+            <!-- Masukkan bagian ini ke dalam <main> -->
+            <div class="setor-content-wrapper px-5 py-4">
+                <div class="card table-riwayat p-4 mt-3">
+                    <h5 class="setor-card-title mb-3">Riwayat Setor Jelantah</h5>
+                    <div class="table-responsive">
+                        <table class="table table-setor mb-0">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Tanggal</th>
+                                    <th scope="col">Volume</th>
+                                    <th scope="col">Koin</th>
+                                    <th scope="col">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>16/11/26</td>
+                                    <td>5 Liter</td>
+                                    <td class="text-koin">+25</td>
+                                    <td>Diterima</td>
+                                </tr>
+                                <tr>
+                                    <td>7/11/26</td>
+                                    <td>5 Liter</td>
+                                    <td class="text-koin">+25</td>
+                                    <td>Diterima</td>
+                                </tr>
+                                <tr>
+                                    <td>28/10/26</td>
+                                    <td>3 Liter</td>
+                                    <td class="text-koin">+15</td>
+                                    <td>Diterima</td>
+                                </tr>
+                                <tr>
+                                    <td>15/10/26</td>
+                                    <td>4 Liter</td>
+                                    <td class="text-koin">+20</td>
+                                    <td>Diterima</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
             </div>
+
         </main>
-        
     </div>
     <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
     <script>
