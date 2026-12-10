@@ -106,6 +106,9 @@ Pengguna memulai dengan mendaftarkan akun, lalu mengakses panduan penyimpanan mi
 </table>
 
 ### UI Design
-[gambar]
+<img width="2173" height="1405" alt="Colors" src="https://github.com/user-attachments/assets/4f3d46d9-2813-426a-9e3b-c8dca87f40eb" />
+<img width="1069" height="889" alt="Typography" src="https://github.com/user-attachments/assets/e81caeae-6246-4b5f-a190-a7986ddf70ee" />
+<img width="1269" height="1565" alt="Component" src="https://github.com/user-attachments/assets/bbd5af23-5cea-4782-8397-53a41853fa71" />
+
 
 **-Tim Pengembang: Kelompok 3 TMD CCIT 3A**
