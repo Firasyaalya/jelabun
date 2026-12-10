@@ -658,7 +658,6 @@ body {
 
 .profile-page-bg .container-fluid .list-group {
   border: 1px solid var(--neutral-gray-200);
-  overflow: hidden;
 }
 
 .profile-page-bg .container-fluid .list-group-item {
